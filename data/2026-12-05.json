@@ -1,0 +1,90 @@
+{
+  "titulo": "Estimulación transcraneal en depresión mayor, uso problemático de internet y redes cerebrales en depresión y esquizofrenia: claves del 5 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Translational Psychiatry publica un ensayo aleatorizado con 20 personas con depresión mayor sobre cambios en el EEG durante cinco días de estimulación transcraneal de corriente alterna. Scientific Reports recoge un estudio transversal con 251 adultos turcos que vincula impulsividad, desplazamiento compulsivo y uso problemático de internet. Otro estudio de Translational Psychiatry compara con resonancia las redes cerebrales de 315 personas con depresión mayor, 460 con esquizofrenia y 915 controles sanos.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un ensayo aleatorizado con 20 personas con depresión mayor describe cambios en la actividad alfa del EEG durante cinco días de estimulación transcraneal de corriente alterna",
+      "cuerpo": "Translational Psychiatry ha publicado el 5 de diciembre de 2026, en acceso abierto y como versión anticipada que puede modificarse antes de la versión definitiva, un ensayo controlado aleatorizado doble ciego (NCT03994081) firmado, entre otros, por Athena Stein y Flavio Frohlich, de la Universidad de Carolina del Norte en Chapel Hill. Participaron 20 personas con trastorno depresivo mayor, que recibieron estimulación transcraneal de corriente alterna (tACS) de 10 Hz real o simulada, durante 40 minutos al día a lo largo de 5 días, dirigida a la corteza prefrontal dorsolateral izquierda y derecha. Se registró electroencefalografía de alta densidad antes y después de la estimulación cada día. Según el resumen, el cuarto día se observaron reducciones de la potencia alfa en regiones frontales y parietales (t entre −2,42 y −3,82; p < 0,05) y, el segundo día, reducciones de la conectividad frontal bilateral (t = −2,53; p < 0,05). En un análisis exploratorio, la reducción de alfa del cuarto día se asoció con mayor sensibilidad a la recompensa (rho de Spearman = −0,6). La muestra es pequeña, la página consultada no detalla el reparto entre el grupo real y el simulado y las correlaciones clínicas son exploratorias, por lo que el estudio no permite concluir sobre eficacia terapéutica; los autores lo presentan como apoyo para optimizar la dosificación en trabajos futuros.",
+      "fuente": "Translational Psychiatry",
+      "url": "https://www.nature.com/articles/s41398-026-04579-1"
+    },
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un estudio transversal con 251 adultos turcos asocia la impulsividad con el desplazamiento compulsivo por pantallas y este con el uso problemático de internet y de redes sociales",
+      "cuerpo": "Scientific Reports ha publicado el 5 de diciembre de 2026, en acceso abierto y en versión anticipada susceptible de edición, un estudio transversal de Mustafa Savci y colaboradores, de universidades de Turquía y Estados Unidos, sobre la impulsividad, el «binge scrolling» (desplazamiento compulsivo por contenidos), el uso problemático de internet (PIU) y el uso problemático de redes sociales (PSMU). La muestra fue de 251 personas adultas de Turquía, reclutadas en línea mediante muestreo en bola de nieve. Los autores compararon un análisis factorial confirmatorio de cuatro factores con otro de tres y ajustaron un modelo de ecuaciones estructurales con 5.000 remuestreos bootstrap. La impulsividad se asoció con el binge scrolling (β = 0,566), y este con el PIU (β = 0,519) y con el PSMU (β = 0,583). Los efectos indirectos a través del binge scrolling fueron β = 0,294 (IC 95 % [0,172; 0,447]) para el PIU y β = 0,330 (IC 95 % [0,216; 0,477]) para el PSMU; los efectos directos de la impulsividad fueron β = 0,394 y β = 0,317. Ambos tipos de uso problemático correlacionaron r = 0,948 y el modelo de tres factores ajustó de forma similar, por lo que los autores piden más investigación sobre su medición. Subrayan que el diseño transversal no establece mediación temporal ni causal.",
+      "fuente": "Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-026-82622-3"
+    },
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un estudio de resonancia magnética con 1.690 participantes compara las redes morfológicas de sustancia gris y blanca en depresión mayor y esquizofrenia",
+      "cuerpo": "Translational Psychiatry ha publicado el 5 de diciembre de 2026, como versión anticipada sujeta a posibles ediciones, un estudio transversal multicéntrico de resonancia magnética estructural liderado por Yunhong Liu y Junle Li, con Jinhui Wang (South China Normal University) como autor de correspondencia. Incluyó a 315 personas con trastorno depresivo mayor, 460 con esquizofrenia y 915 controles sanos. Se construyeron redes morfológicas individuales de sustancia gris y de sustancia blanca y se analizaron la topología global, la centralidad nodal y la conectividad morfológica, además de su solapamiento espacial con mapas de neurotransmisores y mitocondriales. Según el resumen, ambos trastornos compartieron un patrón global de mayor integración en las redes de sustancia gris y blanca, con cambios de segregación que dependían del tejido. La esquizofrenia mostró más alteraciones de centralidad nodal que la depresión; en ambos casos se implicaron regiones visuales (sustancia gris), sensoriomotoras (sustancia blanca) y la red frontoparietal. Las alteraciones se correspondieron espacialmente con varias características de neurotransmisores y mitocondriales. Se trata de un diseño transversal y de un hallazgo de neuroimagen: la página consultada no ofrece tamaños del efecto y el estudio no permite inferir causalidad ni utilidad diagnóstica.",
+      "fuente": "Translational Psychiatry",
+      "url": "https://www.nature.com/articles/s41398-026-04578-2"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Distinguir cambios neurofisiológicos de eficacia clínica",
+      "descripcion": "Puede ser útil recordar que el ensayo con tACS, de 20 participantes y con correlaciones clínicas exploratorias, describe cambios en el EEG y no demuestra por sí solo un beneficio terapéutico."
+    },
+    {
+      "titulo": "Explorar el uso de pantallas sin asumir causalidad",
+      "descripcion": "Puede ser oportuno preguntar por el desplazamiento compulsivo por contenidos al evaluar el uso problemático de internet, teniendo presente que el estudio es transversal, con una muestra online de 251 personas, y que sus autores no establecen mediación causal."
+    },
+    {
+      "titulo": "Leer la neuroimagen transdiagnóstica con cautela",
+      "descripcion": "Puede ser razonable considerar los hallazgos de redes morfológicas como evidencia de grupo y no como herramienta diagnóstica individual, dado el diseño transversal y la ausencia de tamaños del efecto en la versión consultada."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.nature.com/articles/s41398-026-04579-1",
+    "https://www.nature.com/articles/s41598-026-82622-3",
+    "https://www.nature.com/articles/s41398-026-04578-2"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Un ensayo con tACS en depresión mayor registra cambios en la actividad alfa del EEG",
+    "slide1": {
+      "titular": "Depresión mayor: cambios del EEG con estimulación",
+      "subtitulo": "Ensayo aleatorizado doble ciego en Translational Psychiatry"
+    },
+    "slide2": {
+      "puntos": [
+        "Participaron 20 personas con trastorno depresivo mayor.",
+        "Recibieron tACS de 10 Hz real o simulada durante 5 días."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Se registró EEG de alta densidad antes y después de cada sesión.",
+        "El cuarto día hubo reducciones de potencia alfa frontal y parietal."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "La muestra es pequeña y las correlaciones clínicas son exploratorias.",
+        "Los autores lo plantean como apoyo para optimizar la dosificación futura."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "El estudio describe cambios en la actividad alfa del EEG con tACS en 20 personas con depresión mayor; sus correlaciones clínicas son exploratorias.",
+      "fuente_apa": "Stein, A., Schwippel, T., Pupillo, F., LaGarde, H., Zhang, M., Rubinow, D., y Frohlich, F. (2026, 5 de diciembre). Daily EEG reveals stage-specific alpha power and functional connectivity modulation across five days of tACS in major depressive disorder. Translational Psychiatry. https://www.nature.com/articles/s41398-026-04579-1",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un ensayo aleatorizado con 20 personas con depresión mayor describe cambios en la actividad alfa del EEG durante cinco días de tACS; los autores señalan que las correlaciones clínicas son exploratorias.",
+  "hashtags": [
+    "#Psicología",
+    "#SaludMental",
+    "#Depresión",
+    "#Neurociencia",
+    "#Investigación"
+  ]
+}

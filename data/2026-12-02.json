@@ -1,0 +1,93 @@
+{
+  "titulo": "Infradenuncia de los delitos de odio en España, una puntuación de metilación y los síntomas negativos de la esquizofrenia y las diferencias en servicios de análisis conductual aplicado para niños con autismo: claves del 2 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "El Colegio Oficial de la Psicología de Madrid ha difundido un artículo de Anuario de Psicología Jurídica según el cual solo el 10,76 % de las víctimas de delitos de odio encuestadas (43 de 437) denunció ante la policía. JAMA Network Open ha publicado un estudio de cohortes noruego en el que una puntuación de metilación del ADN se asocia con más síntomas negativos a diez años, con un efecto pequeño y pendiente de replicación. Una carta de investigación en la misma revista, con 16.185 niños con autismo, halla diferencias en la intensidad de los servicios de análisis conductual aplicado según raza y etnia, tipo de seguro y región.",
+  "audiencia": "ambos",
+  "nacionales": [
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un artículo de Anuario de Psicología Jurídica cifra en el 10,76 % las víctimas de delitos de odio que denunciaron ante la policía",
+      "cuerpo": "El Colegio Oficial de la Psicología de Madrid difundió el 2 de diciembre de 2026, en su sección «Sonidos de Psicología», un episodio dedicado a un artículo publicado en Anuario de Psicología Jurídica (volumen 36, e260470; publicado en línea el 24 de febrero de 2026) sobre la baja frecuencia de denuncia de los delitos de odio en España. Firman el trabajo Jesús Gómez, Andrea Gimenez-Salinas, Tomás Fernández-Villaza, Concha Antón, Carlos J. Máñez y Javier López-Gutiérrez. Los autores analizan la primera encuesta nacional de victimización por delitos de odio, realizada entre diciembre de 2020 y marzo de 2021 por la Oficina Nacional de Lucha contra los Delitos de Odio, con muestreo en cadena a través de organizaciones y asociaciones. Respondieron 782 personas y el análisis se centró en las 437 que declararon haber sido víctimas en los últimos cinco años. Compararon esos datos con los registros policiales de denuncias (2014-2020, N = 9.755) mediante tablas de contingencia y pruebas de chi-cuadrado. Solo 43 de las 437 víctimas (10,76 %) denunciaron ante la policía, lo que implica una infradenuncia cercana al 90 %. Hubo diferencias significativas según el nivel de estudios, la situación laboral, haber sido víctima más de una vez en cinco años (las víctimas reiteradas denunciaron menos), la relación con el agresor (vecinos y familiares se denunciaron más) y la gravedad del hecho. El sexo y la edad no mostraron diferencias significativas. Entre las recomendaciones de los autores figuran reforzar la confianza en la policía, ampliar el apoyo a las víctimas, realizar campañas de sensibilización y apoyarse en redes comunitarias e intermediarios de confianza. Reconocen como limitaciones la baja participación de personas migrantes y una posible sobrerrepresentación de personas con estudios universitarios y residentes en Madrid. Se trata de un estudio transversal con muestra no probabilística.",
+      "fuente": "Anuario de Psicología Jurídica, difundido por el Colegio Oficial de la Psicología de Madrid",
+      "url": "https://journals.copmadrid.org/apj/art/apj2026a3"
+    }
+  ],
+  "internacionales": [
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un estudio en JAMA Network Open asocia una puntuación de metilación del ADN con los síntomas negativos a diez años en trastornos psicóticos",
+      "cuerpo": "JAMA Network Open publicó el 2 de diciembre de 2026 un estudio de cohortes pronóstico firmado por Jonelle D. Villar, Stephanie Le Hellard y otros autores de Bergen (Noruega), que examina si una puntuación de metilación del ADN asociada a la esquizofrenia (bSCZ-PMS), medida en sangre al inicio, se relaciona con los síntomas negativos a diez años. Los datos proceden de la cohorte longitudinal TOP, de Oslo. De 220 participantes con seguimiento a diez años, 160 tenían datos de metilación basales y se analizaron: 69 con esquizofrenia, 52 con trastorno bipolar, 5 con trastorno depresivo mayor y 34 con otros trastornos psicóticos. Tras ajustar por los síntomas negativos y el funcionamiento basales, una puntuación más alta se asoció con más síntomas negativos a diez años (β = 0,061; IC del 95 %: 0,018-0,105; p = 0,006), lo que equivale a un aumento aproximado del 6,3 % en la escala PANSS-N por cada desviación estándar. Añadir la puntuación elevó el R² ajustado de 0,242 a 0,268. Las personas con síntomas negativos sostenidos tuvieron una puntuación media más alta (diferencia de 0,77; IC del 95 %: 0,16-1,38). La puntuación no se asoció con los síntomas negativos basales (β = 0,03; p = 0,30), y la asociación se mantuvo al ajustar por duración de la psicosis sin tratar, edad y sexo. Los autores señalan que la puntuación podría aportar información complementaria a las medidas clínicas, pero que hace falta replicarla en otras cohortes antes de plantear su uso como biomarcador. Entre las limitaciones citan una única cohorte noruega, el diseño observacional, una sola medición y un tamaño de efecto pequeño.",
+      "fuente": "JAMA Network Open",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857233"
+    },
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Una carta de investigación en JAMA Network Open halla diferencias en la intensidad de los servicios de análisis conductual aplicado para niños con autismo",
+      "cuerpo": "JAMA Network Open publicó el 2 de diciembre de 2026 una carta de investigación de Sara F. Abu-Aridah, Leslie C. Neely y Carolina Vivas-Valencia, de la Universidad de Texas en San Antonio, sobre diferencias sociodemográficas y geográficas en los servicios de análisis conductual aplicado (ABA) para niños con trastorno del espectro autista (TEA). Es un estudio de cohortes con datos de reclamaciones de seguros privados de Estados Unidos (2020 a junio de 2025). La cohorte analítica la formaron 16.185 niños con TEA que recibieron al menos un día de servicio de ABA en los 12 meses posteriores a su primer diagnóstico; alrededor del 77 % eran varones y cerca del 85 % tenía entre 1 y 11 años. Se emplearon modelos de regresión binomial negativa truncada en cero y se informan razones de tasas de incidencia (IRR). En comparación con los niños blancos no hispanos, la intensidad de ABA fue menor en los niños negros no hispanos (IRR = 0,85; IC del 95 %: 0,83-0,88) y en los hispanos (IRR = 0,93; IC del 95 %: 0,90-0,96); en los asiáticos no hispanos no hubo diferencia significativa. Los niños con Medicaid recibieron menos intensidad que los asegurados con seguros comerciales (IRR = 0,84; IC del 95 %: 0,82-0,86). Respecto al Medio Oeste, la intensidad fue menor en el Sur (IRR = 0,94) y en el Oeste (IRR = 0,89) y mayor en el Noreste (IRR = 1,07). Los autores advierten de que estas diferencias no deben leerse como diferencias en la calidad del tratamiento ni en los resultados, y de que los datos de reclamaciones no permiten saber si reflejan desigualdades. Entre las limitaciones citan que no se recoge la necesidad individual, que los servicios prestados en escuelas o programas públicos pueden no aparecer y un posible sesgo de selección.",
+      "fuente": "JAMA Network Open",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857234"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Tener presente la infradenuncia al valorar a víctimas de delitos de odio",
+      "descripcion": "Puede ser útil preguntar de forma explícita por posibles agresiones o amenazas de odio en la evaluación, teniendo en cuenta que, según la encuesta analizada, la gran mayoría de las víctimas no denunció y que los resultados proceden de una muestra no probabilística recogida en 2020-2021."
+    },
+    {
+      "titulo": "Tratar los biomarcadores epigenéticos como hallazgos en investigación",
+      "descripcion": "Puede ser prudente considerar la puntuación de metilación como una línea de investigación aún sin utilidad clínica establecida, dado que el efecto fue pequeño, procede de una sola cohorte noruega y los propios autores piden replicación."
+    },
+    {
+      "titulo": "Interpretar con cautela las diferencias en intensidad de servicios",
+      "descripcion": "Puede ser oportuno recordar, al revisar el acceso a intervenciones en autismo, que los datos de reclamaciones de Estados Unidos describen diferencias en intensidad y no permiten concluir desigualdad ni diferencias en calidad o resultados."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://journals.copmadrid.org/apj/art/apj2026a3",
+    "https://web.copmadrid.org/actualidad-y-comunicacion/noticias-y-eventos/noticias/sonidos-de-psicologia-delitos-de-odio-e-infradenuncia-3446",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857233",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857234"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Un artículo de Anuario de Psicología Jurídica cifra en el 10,76 % las víctimas de delitos de odio que denunciaron",
+    "slide1": {
+      "titular": "Delitos de odio: solo el 10,76 % denunció",
+      "subtitulo": "Artículo en Anuario de Psicología Jurídica difundido por el COP Madrid"
+    },
+    "slide2": {
+      "puntos": [
+        "Encuesta nacional realizada entre diciembre de 2020 y marzo de 2021.",
+        "Se analizaron 437 víctimas de los últimos cinco años."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Solo 43 de 437 víctimas denunciaron ante la policía.",
+        "La infradenuncia se acerca al 90 %.",
+        "Las víctimas reiteradas denunciaron menos."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "Los autores proponen reforzar la confianza en la policía y el apoyo a las víctimas.",
+        "La muestra no fue probabilística y hubo poca participación migrante."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Según los autores, solo alrededor del 10 % de las víctimas de delitos de odio denunció, lo que implica una infradenuncia cercana al 90 %.",
+      "fuente_apa": "Gómez, J., Gimenez-Salinas, A., Fernández-Villaza, T., Antón, C., Máñez, C. J., y López-Gutiérrez, J. (2026). Underreporting rate in hate crimes in Spain: Why is so high? Anuario de Psicología Jurídica, 36, e260470. https://doi.org/10.5093/apj2026a3",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Según un artículo de Anuario de Psicología Jurídica difundido por el COP Madrid, solo el 10,76 % de las víctimas de delitos de odio encuestadas denunció ante la policía.",
+  "hashtags": [
+    "#Psicología",
+    "#SaludMental",
+    "#DelitosDeOdio",
+    "#Victimología",
+    "#PsicologíaJurídica"
+  ]
+}

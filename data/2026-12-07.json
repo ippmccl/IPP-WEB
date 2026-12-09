@@ -1,0 +1,90 @@
+{
+  "titulo": "Ansiedad en la enfermedad de Parkinson, puntuaciones de afinidad en el continuo de la psicosis y genes de autismo en neurogénesis: claves del 7 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Translational Psychiatry publica el 7 de diciembre un metaanálisis de 55 informes con 9.605 participantes sobre correlatos clínicos de la ansiedad en el Parkinson, un estudio de prueba de concepto con 670 personas sobre puntuaciones de afinidad en el continuo de la psicosis y un estudio in vitro en el que la represión de 17 de 87 genes de autismo altera la trayectoria de desarrollo neuronal.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un metaanálisis de 55 informes con 9.605 participantes identifica 11 asociaciones robustas de la ansiedad en la enfermedad de Parkinson",
+      "cuerpo": "Translational Psychiatry ha publicado el 7 de diciembre de 2026 una revisión sistemática con metaanálisis sobre los correlatos clínicos de la ansiedad en la enfermedad de Parkinson. Se buscó en siete bases de datos internacionales y chinas hasta el 10 de agosto de 2026. Cumplieron los criterios 55 informes con 9.605 participantes, y 50 contribuyeron a la síntesis cuantitativa. Se aplicaron metaanálisis de efectos aleatorios con estimación por máxima verosimilitud restringida, corrección de Benjamini-Hochberg sobre 72 factores y varios análisis de sensibilidad. Se clasificaron como robustas 11 asociaciones: sexo femenino, menor edad de inicio del Parkinson, fluctuaciones motoras, depresión, uso de antidepresivos, mayores puntuaciones en la escala de Hamilton y en el inventario de Beck para la depresión, y mayores puntuaciones totales y de las partes I a III de la escala UPDRS. El tabaquismo y el estadio de Hoehn-Yahr mantuvieron apoyo tras la corrección, pero fueron sensibles a los análisis de sensibilidad, y los hallazgos cognitivos y funcionales no se sostuvieron de forma consistente. Los autores concluyen que la ansiedad se vincula a un perfil neuropsiquiátrico y de carga de enfermedad más amplio, aunque la heterogeneidad y el predominio de evidencia transversal impiden inferir causalidad.",
+      "fuente": "Translational Psychiatry",
+      "url": "https://www.nature.com/articles/s41398-026-04609-y.pdf"
+    },
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un estudio con 670 participantes propone puntuaciones de afinidad para describir el continuo de la psicosis y explora la predicción de resultados a un año",
+      "cuerpo": "Translational Psychiatry ha publicado el 7 de diciembre de 2026, como versión anticipada sujeta a edición, un estudio de prueba de concepto cuyo primer firmante es Tina D. Kristensen. Emplea puntuaciones de afinidad, que miden el parecido de cada participante con grupos de referencia a partir de variables clínicas, cognitivas, de consumo de sustancias y demográficas. La muestra incluyó a 670 personas de 18 a 60 años: 284 controles sanos, 201 con riesgo ultraalto de psicosis, 128 con primer episodio psicótico y 57 con esquizofrenia. Se construyeron perfiles multivariantes, se derivaron índices de heterogeneidad, se examinó su relación con volúmenes cerebrales regionales en resonancia magnética y se utilizó regresión logística con red elástica para predecir resultados a un año en el grupo de alto riesgo. Las precisiones de clasificación diagnóstica oscilaron entre 0,59 y 0,85. Las puntuaciones se asociaron con volúmenes frontales, temporales y parietales. En el grupo de alto riesgo, dos índices de heterogeneidad predijeron la transición a psicosis al año (AUC = 0,865; Brier = 0,027) y la remisión (AUC = 0,813; Brier = 0,045). Los propios autores lo describen como prueba de concepto y no como herramienta clínica validada.",
+      "fuente": "Translational Psychiatry",
+      "url": "https://www.nature.com/articles/s41398-026-04601-6.pdf"
+    },
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un estudio in vitro identifica 17 genes de autismo cuya represión altera la trayectoria de desarrollo en un modelo humano de neurogénesis cortical",
+      "cuerpo": "Translational Psychiatry ha publicado el 7 de diciembre de 2026, como versión anticipada que puede editarse, un estudio de laboratorio sobre genes asociados al autismo. Los autores emplearon CROP-Seq para reprimir 87 genes de autismo de alta confianza en un modelo humano in vitro de neurogénesis cortical. De ellos, 17 modificaron de forma significativa la trayectoria de desarrollo. La represión de esos 17 genes produjo un estado celular compartido, con alteraciones en la proliferación, la diferenciación, el ciclo celular, la biología de los microtúbulos y las proteínas de unión al ARN. Se caracterizaron más de 3.000 genes con expresión diferencial, y 286 de ellos tenían perfiles de expresión correlacionados con los cambios en la trayectoria de desarrollo. La página consultada no ofrece datos sobre el número de réplicas, de células ni de donantes. Se trata de investigación básica en un modelo celular, no de un estudio con personas, de modo que sus resultados no se traducen de forma directa en recomendaciones de evaluación o intervención clínica y deberían interpretarse como una aportación a la comprensión de los mecanismos biológicos del neurodesarrollo.",
+      "fuente": "Translational Psychiatry",
+      "url": "https://www.nature.com/articles/s41398-026-04313-x.pdf"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Explorar la ansiedad en la enfermedad de Parkinson",
+      "descripcion": "Puede ser útil considerar la ansiedad, junto con la depresión, en la evaluación de personas con Parkinson, teniendo presente que el metaanálisis describe asociaciones sobre todo transversales."
+    },
+    {
+      "titulo": "Interpretar los modelos predictivos como prueba de concepto",
+      "descripcion": "Puede ser prudente tratar las puntuaciones de afinidad como una línea de investigación en fase exploratoria y no como una herramienta de pronóstico clínico validada."
+    },
+    {
+      "titulo": "Distinguir investigación básica de práctica clínica",
+      "descripcion": "Puede ser oportuno recordar que los resultados sobre genes de autismo proceden de un modelo celular in vitro y no deberían trasladarse directamente a la evaluación o la intervención."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.nature.com/articles/s41398-026-04609-y.pdf",
+    "https://www.nature.com/articles/s41398-026-04601-6.pdf",
+    "https://www.nature.com/articles/s41398-026-04313-x.pdf"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Un metaanálisis identifica 11 asociaciones robustas de la ansiedad en el Parkinson",
+    "slide1": {
+      "titular": "Ansiedad en el Parkinson: qué factores se asocian",
+      "subtitulo": "Metaanálisis en Translational Psychiatry con 9.605 participantes"
+    },
+    "slide2": {
+      "puntos": [
+        "Se incluyeron 55 informes con 9.605 participantes.",
+        "Se analizaron 72 factores con corrección por falsos positivos."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Se clasificaron 11 asociaciones como robustas.",
+        "Incluyen sexo femenino, depresión y menor edad de inicio del Parkinson."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "Predomina la evidencia transversal y hay heterogeneidad.",
+        "Los autores indican que no se puede inferir causalidad."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Los autores concluyen que la ansiedad en el Parkinson se vincula a un perfil neuropsiquiátrico más amplio, pero la evidencia es sobre todo transversal y heterogénea.",
+      "fuente_apa": "Translational Psychiatry. (2026, 7 de diciembre). Clinical correlates of anxiety in Parkinson's disease: a systematic review and meta-analysis. https://www.nature.com/articles/s41398-026-04609-y",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un metaanálisis de 55 informes con 9.605 participantes identifica 11 asociaciones robustas de la ansiedad en la enfermedad de Parkinson; los autores advierten de que no se puede inferir causalidad.",
+  "hashtags": [
+    "#Psicología",
+    "#Neuropsicología",
+    "#Ansiedad",
+    "#Parkinson",
+    "#SaludMental"
+  ]
+}
