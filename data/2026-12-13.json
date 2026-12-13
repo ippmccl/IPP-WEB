@@ -1,0 +1,85 @@
+{
+  "titulo": "Sanidad publica el Informe Anual del Sistema Nacional de Salud 2025 con datos de salud mental, la APA revisa la atención basada en la medición y JAMA resume un estudio sobre p-tau217 y deterioro cognitivo: claves del 13 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "El Ministerio de Sanidad difunde su Informe Anual del Sistema Nacional de Salud 2025, con un 36,8 % de la población con un problema de salud mental registrado en atención primaria y una tasa de suicidio de 7,6 por 100.000 habitantes. Monitor on Psychology, de la APA, recoge pautas para incorporar la atención basada en la medición en psicoterapia. JAMA resume un estudio de JAMA Neurology según el cual niveles más altos de p-tau217 en plasma se asocian con mayor riesgo de deterioro cognitivo en personas de 60 a 90 años sin deterioro inicial.",
+  "audiencia": "ambos",
+  "nacionales": [
+    {
+      "tipo": "SALUD PÚBLICA",
+      "titular": "Sanidad publica el Informe Anual del Sistema Nacional de Salud 2025, que sitúa en el 36,8 % la población con un problema de salud mental registrado en atención primaria",
+      "cuerpo": "El Ministerio de Sanidad ha difundido el 10 de diciembre de 2026 una nota de prensa sobre el Informe Anual del Sistema Nacional de Salud 2025. Entre los datos de salud mental que recoge la nota, el 36,8 % de la población tiene registrado algún problema de salud mental en atención primaria. Por trastornos, se citan 116,2 casos por cada 1.000 habitantes de ansiedad, 93,8 de trastornos del sueño y 50,0 de trastornos depresivos. La prevalencia supera el 40 % a partir de los 50 años y el 50 % a partir de los 80. La tasa de suicidio es de 7,6 por 100.000 habitantes, un 5,8 % inferior a la del año anterior y un 23,3 % por debajo de la media de la Unión Europea. En estilos de vida, el 24,8 % de las personas adultas es sedentaria en su tiempo libre, el 15,4 % fuma a diario y el consumo diario y habitual de alcohol aumentó en 2025 respecto a 2023, sin que la nota indique la cifra. La esperanza de vida al nacer alcanzó los 84 años en 2024. Según la nota, el 51,6 % de la población considera que el sistema sanitario funciona bien o bastante bien. Conviene tener presente que este análisis se basa en la nota de prensa del Ministerio y no en el informe completo, por lo que la metodología y la definición de cada indicador deberían consultarse en el documento original. Los registros de atención primaria reflejan problemas diagnosticados y anotados, no necesariamente la prevalencia real en la población. Podrían servir como referencia de contexto para quienes trabajan en el ámbito sanitario."
+    }
+  ],
+  "internacionales": [
+    {
+      "tipo": "CLÍNICA",
+      "titular": "Monitor on Psychology de la APA revisa cómo incorporar la atención basada en la medición en la práctica psicoterapéutica",
+      "cuerpo": "La revista Monitor on Psychology, de la American Psychological Association (APA), publicó el 1 de noviembre de 2026, dentro de su número de noviembre y diciembre, un artículo de formación continua de Ashley Abramson sobre la atención basada en la medición, es decir, el uso de instrumentos validados para orientar la psicoterapia. El texto indica que esta forma de trabajo se asocia con mejores resultados y que la retroalimentación sistemática ayuda a detectar casos que se desvían, reforzar lo que funciona y aumentar la motivación de los pacientes. Señala también que su implantación sigue siendo baja y menciona entre las barreras la pérdida de tiempo de terapia, el rechazo de algunos pacientes y la dificultad para elegir herramientas. Entre las recomendaciones figuran empezar con una sola medida breve y validada, adaptarla al motivo de consulta y al enfoque terapéutico, recoger datos en la admisión y después cada una o dos sesiones, y revisar las puntuaciones junto con el paciente. Cita instrumentos como el GAD-7, el PHQ-9, el Working Alliance Inventory o el Youth Top Problems Assessment. Si no hay mejoría, plantea revisar la frecuencia de las sesiones, la modalidad terapéutica, la derivación a psiquiatría o el diagnóstico. Como limitaciones, recuerda que el autoinforme puede ser inexacto y que factores externos pueden estancar las puntuaciones. El artículo no ofrece datos cuantitativos ni tamaños del efecto, y se trata de un texto divulgativo y de orientación práctica, no de un ensayo."
+    },
+    {
+      "tipo": "NEUROCIENCIA",
+      "titular": "JAMA resume un estudio en JAMA Neurology que relaciona niveles más altos de p-tau217 en plasma con mayor riesgo de deterioro cognitivo futuro",
+      "cuerpo": "La revista JAMA publicó el 11 de diciembre de 2026 una breve de investigación sobre un estudio aparecido en JAMA Neurology, con el título «P-tau217 May Predict Future Cognitive Decline Risk» (DOI 10.1001/jama.2026.24065). Según este resumen, el estudio incluyó a unas 2.200 personas de entre 60 y 90 años sin deterioro cognitivo al inicio. Niveles más altos de p-tau217 en plasma se asociaron con un mayor deterioro cognitivo posterior, incluso antes de que aparecieran síntomas. En personas de 75 años, el riesgo a cinco años de deterioro cognitivo leve fue del 7 % con niveles más bajos y del 17 % con niveles más altos; a diez años, del 15 % frente al 35 %. Los autores sugieren que combinar el p-tau217 con la edad, el sexo y los factores de riesgo genético podría ayudar a estimar el riesgo a corto plazo, orientar el asesoramiento y seleccionar participantes para ensayos de prevención del alzhéimer. Cabe precisar que este análisis se apoya en el resumen publicado por JAMA y no en el artículo original de JAMA Neurology, que no se ha podido consultar, por lo que el diseño detallado y las limitaciones deberían revisarse en dicho artículo. El resumen no indica el uso de esta prueba en la práctica clínica española ni su disponibilidad, y no debería interpretarse como una herramienta diagnóstica para personas concretas."
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Contextualizar los datos de salud mental en atención primaria",
+      "descripcion": "Puede ser útil conocer las cifras de ansiedad, sueño y depresión del Informe Anual del SNS 2025 como marco de referencia, recordando que proceden de la nota de prensa del Ministerio y reflejan problemas registrados, no prevalencia real."
+    },
+    {
+      "titulo": "Valorar la medición sistemática de resultados en la propia consulta",
+      "descripcion": "Podría ser oportuno plantearse incorporar una medida breve y validada, explicada al paciente y revisada con él, teniendo presente que el artículo de la APA es de orientación práctica y no aporta tamaños del efecto."
+    },
+    {
+      "titulo": "Seguir con prudencia la evolución de los biomarcadores plasmáticos",
+      "descripcion": "Puede ser relevante conocer la línea de investigación sobre p-tau217 y riesgo de deterioro cognitivo, sabiendo que la fuente es un resumen y que no define su aplicación clínica en España."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7021",
+    "https://www.apa.org/monitor/2026/11-12/therapy-outcomes-measurement-based-care",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858221"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Informe Anual del Sistema Nacional de Salud 2025: datos de salud mental",
+    "slide1": {
+      "titular": "Salud mental en atención primaria: datos del SNS 2025",
+      "subtitulo": "Informe Anual del Sistema Nacional de Salud, Ministerio de Sanidad"
+    },
+    "slide2": {
+      "puntos": [
+        "El 36,8 % de la población tiene un problema de salud mental registrado.",
+        "Prevalencia superior al 40 % desde los 50 años y al 50 % desde los 80."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Ansiedad: 116,2 casos por 1.000 habitantes.",
+        "Trastornos del sueño: 93,8. Trastornos depresivos: 50,0."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "Tasa de suicidio: 7,6 por 100.000 habitantes, un 5,8 % menos.",
+        "Un 23,3 % por debajo de la media de la Unión Europea."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Los datos proceden de registros de atención primaria: reflejan problemas diagnosticados y anotados, no la prevalencia real en la población.",
+      "fuente_apa": "Ministerio de Sanidad. (2026, 10 de diciembre). España alcanza los 84 años de esperanza de vida al nacer, un máximo histórico. https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7021",
+      "cta": "Guárdalo y síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Informe Anual del SNS 2025: según Sanidad, el 36,8 % de la población tiene registrado un problema de salud mental en atención primaria, con ansiedad (116,2 por 1.000) y trastornos del sueño (93,8) a la cabeza.",
+  "hashtags": [
+    "#Psicología",
+    "#Neuropsicología",
+    "#SaludMental",
+    "#AtenciónPrimaria",
+    "#SaludPública"
+  ]
+}
