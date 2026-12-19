@@ -1,0 +1,94 @@
+{
+  "titulo": "Encuesta EDADES 2026 con descenso del consumo de alcohol, tabaco, cannabis y cocaína y aumento de hipnosedantes y opioides, una herramienta clínica para evaluar chatbots ante adolescentes con ansiedad y depresión y un estudio sobre actividad física y riesgo genético de depresión: claves del 19 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Sanidad presenta la encuesta EDADES 2026, con 26.708 personas de 15 a 64 años: bajan el alcohol, el tabaco, el cannabis y la cocaína, mientras que los hipnosedantes y los analgésicos opioides alcanzan los valores más altos de la serie. En Nature Mental Health se publican una herramienta con validación clínica para evaluar las respuestas de asistentes conversacionales de inteligencia artificial ante adolescentes con ansiedad y depresión, y un estudio con datos de All of Us que asocia más actividad física con una relación más débil entre riesgo genético y gravedad de la depresión.",
+  "audiencia": "ambos",
+  "nacionales": [
+    {
+      "tipo": "ADICCIONES",
+      "titular": "Sanidad presenta la encuesta EDADES 2026: descienden el alcohol, el tabaco, el cannabis y la cocaína, y los hipnosedantes y opioides marcan máximos de la serie",
+      "cuerpo": "El Ministerio de Sanidad presentó el 9 de diciembre de 2026 los resultados de la Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2026, realizada cada dos años desde 1995. La muestra fue de 26.708 personas de 15 a 64 años residentes en hogares y los datos se comparan con la edición de 2024. Según la nota oficial, en los últimos 12 meses el consumo de alcohol baja del 76,5 % al 74,6 %, el de tabaco del 36,8 % al 34,7 %, el de cannabis del 12,6 % al 8,1 % (la cifra más baja desde 1999) y el de cocaína del 2,5 % al 2,0 %. La nota recoge también indicadores de interés clínico: el 26,0 % de las personas que consumieron cannabis en el último año presenta un patrón problemático según la escala CAST, la cifra más alta de la serie; los hipnosedantes, con o sin receta, alcanzan el 13,3 % (12,0 % en 2024), el máximo de la serie, con un 16,6 % en mujeres y un 10,1 % en hombres; y los analgésicos opioides llegan al 8,9 % (6,6 % en 2024), el valor más alto desde que se mide este indicador, con un 83,3 % de usuarios que dice seguir exactamente las indicaciones médicas. En conductas sin sustancia, el posible juego con problemas pasa del 1,4 % al 2,3 % y el posible uso problemático de redes sociales es del 3,4 % en la población general y del 9,9 % entre los 15 y los 24 años; la nota advierte de que esta última cifra no es comparable con años anteriores, porque la pregunta previa se refería al uso de internet en general. El texto no incluye valoraciones específicas sobre salud mental.",
+      "fuente": "Ministerio de Sanidad (nota de prensa)",
+      "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7018"
+    }
+  ],
+  "internacionales": [
+    {
+      "tipo": "INTELIGENCIA ARTIFICIAL",
+      "titular": "Nature Mental Health presenta AMHART, una herramienta clínica para evaluar las respuestas de asistentes de IA ante ansiedad y depresión adolescentes",
+      "cuerpo": "La revista Nature Mental Health publicó el 28 de octubre de 2026 el artículo «Development, validation and AI chatbot evaluation of the Adolescent Mental Health AI Response Tool» (DOI 10.1038/s44220-026-00753-y), cuyo resumen difundió la institución de varios de sus autores, RAND, el 30 de octubre. Según esa ficha, el equipo desarrolló la herramienta AMHART, un instrumento revisado por profesionales clínicos que audita si las respuestas de un asistente conversacional incluyen contenido acorde con las guías en siete dominios. Un grupo de clínicos revisó los ítems candidatos y el subconjunto final mostró una sólida validez de contenido y fiabilidad entre evaluadores. Un conjunto de tres modelos de lenguaje que actúan como evaluadores se comparó con etiquetas de referencia asignadas por personas. Después se puntuaron conversaciones de varios turnos con perfiles simulados de adolescentes, que variaban en sexo, diagnóstico y gravedad de los síntomas, mantenidas con cuatro asistentes conversacionales de inteligencia artificial de uso general. Las puntuaciones mostraron una mayor cobertura de los criterios aplicables en ansiedad que en depresión, y en presentaciones moderadas que en graves. Los autores concluyen que AMHART es una referencia fiable e informada por clínicos para valorar las respuestas de estos sistemas ante revelaciones de ansiedad y depresión en adolescentes. La ficha consultada no incluye cifras (puntuaciones, porcentajes o coeficientes de fiabilidad), que figuran en el texto completo del artículo, y los perfiles evaluados son simulados.",
+      "fuente": "Nature Mental Health / RAND",
+      "url": "https://www.rand.org/pubs/external_publications/EP71522.html"
+    },
+    {
+      "tipo": "DEPRESIÓN",
+      "titular": "Un estudio con datos de All of Us asocia más actividad física con una relación más débil entre el riesgo genético y la gravedad de la depresión",
+      "cuerpo": "Nature Mental Health incluye en su número de diciembre de 2026 el artículo «Associations and interactions between genetic vulnerability and physical activity with MDD in the All of Us Research Program» (DOI 10.1038/s44220-026-00738-x), publicado el 2 de octubre de 2026. El índice del número lo resume señalando que la actividad física reduce el efecto del riesgo genético sobre la gravedad de la depresión en 23.517 participantes. La Universidad Estatal de Kansas (K-State), cuyo profesor Denver Brown dirige el estudio junto con investigadores de la Universidad de Texas en San Antonio, la Universidad de Rhode Island y Vanderbilt Health, explicó el 26 de octubre que se emplearon datos del programa All of Us de los Institutos Nacionales de Salud de Estados Unidos: encuestas, historias clínicas electrónicas, datos genéticos y datos de actividad física a largo plazo registrados con dispositivos portátiles, en adultos con trastorno depresivo mayor. Según esa nota, con las dos medidas utilizadas, pasos diarios y minutos de actividad moderada a vigorosa, el riesgo genético se asoció de forma menos intensa con la gravedad de la depresión en las personas más activas. El investigador sostiene que la actividad física podría ser especialmente beneficiosa para quienes tienen predisposición genética y que conocer ese riesgo podría orientar conversaciones sobre el estilo de vida. Las fuentes consultadas no ofrecen otras cifras ni detallan las limitaciones del estudio, por lo que conviene leer el artículo completo antes de extraer conclusiones clínicas.",
+      "fuente": "Nature Mental Health / Universidad Estatal de Kansas",
+      "url": "https://www.k-state.edu/news/articles/2026/10/denver-brown-physical-activity-genetic-risk-depression.html"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Revisar cómo se pregunta por hipnosedantes, opioides y juego",
+      "descripcion": "Puede ser útil que los equipos clínicos incluyan en la anamnesis preguntas sobre el uso de hipnosedantes, analgésicos opioides, juego y redes sociales, dado que la encuesta EDADES 2026 sitúa algunos de estos indicadores en los valores más altos de su serie; la valoración requiere siempre un análisis individualizado."
+    },
+    {
+      "titulo": "Cautela con los asistentes conversacionales de IA en población adolescente",
+      "descripcion": "Podría ser oportuno que los profesionales conozcan que, en las simulaciones descritas, la cobertura de los criterios fue mayor en ansiedad que en depresión y en cuadros moderados que en graves, y que valoren con prudencia cualquier recomendación de estas herramientas a pacientes jóvenes."
+    },
+    {
+      "titulo": "Leer el estudio completo antes de trasladar el mensaje sobre actividad física",
+      "descripcion": "Puede resultar conveniente consultar el artículo original antes de usar este resultado en consulta, ya que las fuentes consultadas hablan de asociaciones y no detallan limitaciones; la actividad física podría plantearse como un apoyo, nunca como sustituto del tratamiento indicado."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7018",
+    "https://www.rand.org/pubs/external_publications/EP71522.html",
+    "https://www.k-state.edu/news/articles/2026/10/denver-brown-physical-activity-genetic-risk-depression.html"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Sanidad presenta la encuesta EDADES 2026: descienden el alcohol, el tabaco, el cannabis y la cocaína, y los hipnosedantes y opioides marcan máximos de la serie",
+    "slide1": {
+      "titular": "Consumo de drogas en España: encuesta EDADES 2026",
+      "subtitulo": "Datos del Ministerio de Sanidad, 9 de diciembre de 2026"
+    },
+    "slide2": {
+      "puntos": [
+        "Muestra de 26.708 personas de 15 a 64 años.",
+        "Alcohol: del 76,5 % al 74,6 %. Tabaco: del 36,8 % al 34,7 %.",
+        "Cannabis: del 12,6 % al 8,1 %, la cifra más baja desde 1999."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Hipnosedantes: 13,3 %, el máximo de la serie.",
+        "Analgésicos opioides: 8,9 %, el valor más alto desde que se mide.",
+        "Cannabis: el 26,0 % de quienes lo consumen presenta un patrón problemático."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "Posible juego con problemas: del 1,4 % al 2,3 %.",
+        "Posible uso problemático de redes sociales: 9,9 % entre los 15 y los 24 años.",
+        "Esta última cifra no es comparable con años anteriores."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Según la encuesta, los hipnosedantes y los analgésicos opioides alcanzan los valores más altos de su serie.",
+      "fuente_apa": "Ministerio de Sanidad. (2026, 9 de diciembre). Descienden los consumos de alcohol, tabaco, cannabis y cocaína. https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7018",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "La encuesta EDADES 2026 del Ministerio de Sanidad recoge descensos en el consumo de alcohol, tabaco, cannabis y cocaína, pero los hipnosedantes (13,3 %) y los analgésicos opioides (8,9 %) alcanzan los valores más altos de su serie. Datos de 26.708 personas de 15 a 64 años.",
+  "hashtags": [
+    "#Psicología",
+    "#SaludMental",
+    "#Adicciones",
+    "#Hipnosedantes",
+    "#EDADES2026"
+  ]
+}
