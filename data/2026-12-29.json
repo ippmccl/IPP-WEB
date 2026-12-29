@@ -1,0 +1,85 @@
+{
+  "titulo": "Un ensayo sobre contacto breve tras el alta psiquiátrica y la ideación suicida, un estudio de registros sobre mortalidad en la psicosis inducida por sustancias y otro sobre la validez de los síntomas en la evaluación del TDAH adulto: claves del 29 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Psychological Medicine publica un ensayo aleatorizado secuencial con 393 adultos dados de alta de un hospital psiquiátrico en China en el que el contacto breve semanal no mostró una ventaja consistente sobre el mensual para la ideación suicida, un estudio de cohortes con registros de tres países nórdicos (39.888 personas) que asocia la psicosis inducida por sustancias con un HR de mortalidad por todas las causas de 9,82, y un estudio con 1.020 adultos evaluados por posible TDAH según el cual entre el 12 % y el 48 % presenta indicios de respuesta poco creíble en el CAARS, con baja concordancia entre indicadores.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "CLÍNICA",
+      "titular": "Un ensayo con 393 adultos dados de alta de un hospital psiquiátrico en China no halla una ventaja consistente del contacto breve semanal frente al mensual para la ideación suicida",
+      "cuerpo": "Psychological Medicine publicó el 17 de diciembre de 2026 un ensayo aleatorizado secuencial (SMART) sobre intervenciones de contacto breve, enviadas por móvil, para la ideación suicida tras el alta de una hospitalización psiquiátrica (DOI 10.1017/S0033291726106837). Participaron 393 adultos dados de alta del Shenzhen Kangning Hospital, asignados al azar a recibir contacto mensual o semanal durante seis meses; a los tres meses se volvió a aleatorizar en función del cambio en el riesgo de suicidio. La ideación se midió con la versión china de la Escala de Ideación Suicida de Beck al inicio y a 1, 3 y 6 meses. En ambos grupos la ideación descendió entre el inicio y el primer mes, y no se observó una ventaja consistente del contacto semanal sobre el mensual en los seguimientos posteriores. A los seis meses aparecieron diferencias pequeñas entre los grupos iniciales en dos medidas, que no se mantuvieron en el análisis de sensibilidad con imputación múltiple. Las comparaciones entre estrategias adaptativas fueron exploratorias y sin ajuste por comparaciones múltiples. Hubo un suicidio y no se notificaron eventos adversos relacionados con la intervención. Los autores señalan que el reclutamiento quedó por debajo del objetivo previsto, que la retención a los seis meses fue del 70,5 % y que el estudio no estima efectos frente a la atención habitual. Concluyen que estas intervenciones son factibles, que el contacto mensual podría ser más escalable en algunos pacientes y que ajustar la frecuencia según la respuesta podría ayudar a dirigir los recursos de seguimiento."
+    },
+    {
+      "tipo": "SALUD MENTAL",
+      "titular": "Un estudio con registros de Dinamarca, Noruega y Suecia asocia la psicosis inducida por sustancias con una mortalidad por todas las causas casi diez veces mayor que la de la población general",
+      "cuerpo": "Psychological Medicine publicó el 28 de diciembre de 2026 un estudio de cohortes con registros nacionales de Dinamarca, Noruega y Suecia sobre la mortalidad y la incapacidad en la psicosis inducida por sustancias (DOI 10.1017/S0033291726106990). Incluyó a 39.888 personas con este diagnóstico y a 199.440 controles de la población general emparejados por edad y sexo, con 2.237.209 personas-año de seguimiento. Los datos abarcan de 1998 a 2021 en Dinamarca y Suecia y de 2008 a 2021 en Noruega. El cociente de riesgos (HR) de mortalidad por todas las causas fue de 9,82 (IC 95 %: 8,32 a 11,60); de 6,80 por causas naturales y de 20,51 por causas no naturales, con un HR de 37,59 (IC 95 %: 18,48 a 76,48) en las intoxicaciones. Fallecieron 7.740 personas del grupo con psicosis inducida por sustancias (19,4 %), y el suicidio supuso el 18,4 % de esas muertes. El HR de recibir una pensión de incapacidad fue de 13,15 (IC 95 %: 10,12 a 17,09). La mortalidad estuvo elevada en los cuatro tipos de sustancia analizados: alcohol, cannabis, anfetaminas y varias sustancias. Entre las limitaciones, los autores indican que solo se incluyó a pacientes atendidos en servicios especializados, que los diagnósticos fueron clínicos y que no se controlaron factores socioeconómicos, de estilo de vida ni comorbilidades. Describen a este grupo como especialmente desfavorecido y consideran que sus resultados justifican más investigación, prevención y tratamiento."
+    },
+    {
+      "tipo": "NEUROCIENCIA",
+      "titular": "Un estudio con 1.020 adultos evaluados por posible TDAH halla que entre el 12 % y el 48 % presenta indicios de respuesta poco creíble según el indicador del CAARS empleado, con escasa concordancia entre indicadores",
+      "cuerpo": "Psychological Medicine publicó el 21 de diciembre de 2026 un estudio sobre la validez de los síntomas en la evaluación del TDAH en adultos (DOI 10.1017/S0033291726107004). Se analizaron datos clínicos rutinarios de 2017 a 2025 del hospital universitario LVR de Essen: 1.020 adultos remitidos para evaluación completaron el autoinforme CAARS y, en un subconjunto, se dispuso también de informe de una persona allegada. Se aplicaron cuatro indicadores: informe excesivo de síntomas, índice de infrecuencia, índice de inconsistencia y discrepancia entre autoinforme e informante. Los resultados positivos oscilaron entre el 12 % y el 48 % según el indicador; la inatención presentó las tasas más altas y la infrecuencia las más bajas. Salvo en el índice de inconsistencia, los autoinformes dieron más positivos que los informes de allegados. La concordancia entre indicadores fue baja (κ de −0,11 a 0,01), mientras que la concordancia entre autoinforme e informante fue discreta (κ de 0,35 a 0,37). Casi la mitad de los participantes mostró discrepancias superiores a 10 puntos T entre ambas fuentes. Los autores concluyen que la validez de los síntomas en la evaluación del TDAH adulto es multidimensional, por lo que se necesitarían varios indicadores y fuentes de información, y que las discrepancias con el informante deberían interpretarse con cautela. El estudio es retrospectivo y fue preregistrado."
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Interpretar con cautela el contacto breve tras el alta",
+      "descripcion": "Podría ser útil conocer este ensayo como contexto sobre el seguimiento posterior al alta, teniendo presente que las comparaciones adaptativas fueron exploratorias, que la retención a seis meses fue del 70,5 % y que no se comparó con la atención habitual; en la práctica, no sería adecuado extraer de él una pauta de frecuencia de contacto."
+    },
+    {
+      "titulo": "Mantener la vigilancia clínica en la psicosis inducida por sustancias",
+      "descripcion": "Conviene tener presente que, según este estudio de registros, la mortalidad y la pérdida de capacidad laboral fueron muy superiores a las de la población general, con una proporción relevante de muertes por suicidio; podría ser razonable considerar el riesgo suicida y el seguimiento en estos pacientes, sin trasladar las cifras nórdicas de forma directa a otros contextos."
+    },
+    {
+      "titulo": "No apoyarse en un único indicador de validez en el TDAH adulto",
+      "descripcion": "Podría resultar prudente, en la evaluación del TDAH adulto, combinar varias fuentes de información e indicadores de validez, sabiendo que su concordancia fue baja y que la discrepancia con el informante debería interpretarse con cautela; el estudio es retrospectivo y no establece puntos de corte para decidir un diagnóstico."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/adaptive-brief-contact-interventions-for-suicide-ideation-after-psychiatric-hospitalization-a-sequential-multiple-assignment-randomized-trial/CA61B772EFF58F98FDA1A848ED324208",
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/total-and-causespecific-mortality-and-disability-in-patients-with-substanceinduced-psychosis-a-cohort-study-in-three-national-registries/23D5914AD11FF247F7B957CB60EBDC92",
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/attentiondeficithyperactivity-disorder-symptom-assessment-excessive-symptom-report-symptom-inconsistency-and-informant-discrepancy/A698080F7976D9B1D518CCDCB73DEEA7"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Psicosis inducida por sustancias: mortalidad e incapacidad en tres registros nacionales",
+    "slide1": {
+      "titular": "Psicosis inducida por sustancias: ¿qué dicen tres registros nacionales?",
+      "subtitulo": "Estudio de cohortes en Psychological Medicine"
+    },
+    "slide2": {
+      "puntos": [
+        "Registros de Dinamarca, Noruega y Suecia.",
+        "39.888 personas con psicosis inducida por sustancias y 199.440 controles emparejados."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Mortalidad por todas las causas: HR de 9,82.",
+        "Causas no naturales: HR de 20,51.",
+        "Pensión de incapacidad: HR de 13,15."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "El suicidio supuso el 18,4 % de las muertes del grupo.",
+        "Solo se incluyó a pacientes de servicios especializados y no se controlaron factores socioeconómicos ni comorbilidades."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Los autores describen a este grupo como especialmente desfavorecido y consideran que sus resultados justifican más investigación, prevención y tratamiento.",
+      "fuente_apa": "Rognli, E. B., Hjorthøj, C., Taipale, H., et al. (2026). Total and cause-specific mortality and disability in patients with substance-induced psychosis: a cohort study in three national registries. Psychological Medicine, 57, e7. https://doi.org/10.1017/S0033291726106990",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un estudio con registros de Dinamarca, Noruega y Suecia asocia la psicosis inducida por sustancias con una mortalidad por todas las causas casi diez veces mayor que la de la población general y con más riesgo de incapacidad laboral. Los autores piden más investigación, prevención y tratamiento.",
+  "hashtags": [
+    "#Psicología",
+    "#SaludMental",
+    "#Psicosis",
+    "#PrevenciónDelSuicidio",
+    "#PsicologíaClínica"
+  ]
+}
