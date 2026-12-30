@@ -1,0 +1,91 @@
+{
+  "titulo": "Un estudio de imagen en espejo sobre síntomas obsesivo-compulsivos en pacientes tratados con clozapina, otro sobre la cognición cristalizada tras el maltrato infantil en trastornos mentales graves y un análisis de aprendizaje automático sobre intervenciones digitales de una sola sesión en depresión: claves del 30 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Psychological Medicine publica un estudio naturalista con 365 pacientes con esquizofrenia en el que la prevalencia de síntomas obsesivo-compulsivos fue del 9,3 % antes y del 9,0 % después de dos años de clozapina, un estudio transversal con 215 personas con trastornos mentales graves según el cual la cognición cristalizada modera la relación entre el maltrato infantil y el número de hospitalizaciones psiquiátricas, y un análisis secundario de un ensayo con 7.505 adultos con síntomas depresivos que explora si asignar intervenciones digitales de una sola sesión según el perfil de cada persona podría aumentar el beneficio esperado.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "CLÍNICA",
+      "titular": "Un estudio con 365 pacientes con esquizofrenia no halla un aumento clínicamente relevante de síntomas obsesivo-compulsivos tras dos años de tratamiento con clozapina",
+      "cuerpo": "Psychological Medicine publicó el 28 de diciembre de 2026 un estudio naturalista de imagen en espejo sobre síntomas obsesivo-compulsivos (SOC) y trastorno obsesivo-compulsivo (TOC) en pacientes tratados con clozapina (DOI 10.1017/S0033291726106989). Con datos de historias clínicas electrónicas anonimizadas del South London and Maudsley NHS Foundation Trust, se comparó la presencia de estos síntomas en los dos años anteriores y en los dos posteriores al inicio del fármaco en 365 pacientes con esquizofrenia que llevaban al menos dos años de tratamiento y mantuvieron atención continua en el servicio. Presentaron SOC 34 pacientes (9,3 %) antes y 33 (9,0 %) después (prueba de McNemar, p = 0,65), y TOC 4 (1,1 %) antes y 5 (1,4 %) después (p = 0,32). Entre los pacientes con síntomas previos, 8 (19,5 %) empeoraron y 3 (7,3 %) mejoraron (prueba de los signos, p = 0,23), y aparecieron síntomas nuevos en 2. Los autores concluyen que la clozapina no se asoció con un aumento clínicamente relevante de SOC ni de TOC, aunque sugieren que podría haber un empeoramiento de síntomas preexistentes que justificaría un seguimiento más estrecho, y plantean que las asociaciones descritas hasta ahora, basadas sobre todo en notificaciones espontáneas, podrían reflejar un ciclo de sesgo de publicación y de confirmación. Entre las limitaciones señalan el diseño retrospectivo, con cribado mediante procesamiento del lenguaje natural que pudo omitir información, la ausencia de pacientes que suspendieron el fármaco por síntomas tempranos, lo que podría subestimar la incidencia, el periodo de solo dos años y el origen de la muestra en un centro terciario de referencia.",
+      "fuente": "Psychological Medicine (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/clozapineassociated-obsessivecompulsive-symptoms-and-disorders-a-2year-mirrorimage-study-using-electronic-health-records/808F86DDE1901851163F3660CEDA7107"
+    },
+    {
+      "tipo": "NEUROCIENCIA",
+      "titular": "Un estudio con 215 personas con trastornos mentales graves halla que la cognición cristalizada modera la relación entre el maltrato infantil y el número de hospitalizaciones psiquiátricas",
+      "cuerpo": "Psychological Medicine publicó el 22 de diciembre de 2026 un estudio transversal y transdiagnóstico sobre si la cognición cristalizada modera la relación entre el maltrato infantil y los resultados clínicos en trastornos mentales graves (DOI 10.1017/S0033291726106862). Analizó datos de cinco estudios previos de la cohorte australiana del consorcio ResilNet con 215 participantes: 74 con trastorno bipolar, 17 con depresión mayor, 99 con trastornos del espectro esquizofrénico y 26 con primer episodio psicótico. El maltrato se evaluó de forma retrospectiva con el Childhood Trauma Questionnaire (CTQ) y la cognición cristalizada con pruebas de lectura de palabras irregulares. En el número de hospitalizaciones psiquiátricas, el CTQ mostró un efecto principal (razón de tasas de incidencia, IRR, de 1,023; p = 0,001) y una interacción significativa con la cognición cristalizada (p = 0,002). Con una puntuación inferior a 110, cada punto adicional del CTQ se asoció con una IRR de 1,027 (p < 0,001); con una puntuación igual o superior a 110 no hubo asociación (pendiente de 0,001; p = 0,989). No se observó moderación sobre el funcionamiento ni sobre los síntomas. Los autores concluyen que la cognición cristalizada podría amortiguar el efecto del maltrato sobre las hospitalizaciones, pero no sobre el funcionamiento ni los síntomas actuales. Señalan como limitaciones el diseño transversal, la medida retrospectiva del maltrato, la falta de datos sobre estresores y apoyos recientes y que, al excluir uno de los estudios de origen (VOICES2), el efecto principal y la moderación dejaron de ser significativos.",
+      "fuente": "Psychological Medicine (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/crystallized-cognition-as-an-outcomemoderator-following-earlylife-adversity-in-severe-mental-illness/B635404B4AF7E420F0AB74E5A5A524CE"
+    },
+    {
+      "tipo": "INVESTIGACIÓN",
+      "titular": "Un análisis secundario con 7.505 adultos con síntomas depresivos explora si asignar intervenciones digitales de una sola sesión según el perfil de cada persona podría aumentar el beneficio esperado",
+      "cuerpo": "Psychological Medicine publicó el 28 de diciembre de 2026 un análisis secundario de un ensayo aleatorizado preregistrado sobre intervenciones digitales de una sola sesión para la depresión, orientado a explorar la heterogeneidad del efecto (DOI 10.1017/S003329172610693X). Participaron 7.505 adultos de Estados Unidos con una puntuación de 10 o más en el PHQ-9, reclutados en línea y asignados a una de 12 intervenciones o a un control de atención; el seguimiento fue de cuatro semanas y el análisis de resultados incluyó a 5.957 personas (79,4 %). Recibir cualquier intervención produjo una mejora pequeña frente al control (0,33 puntos del PHQ-9; d = 0,07; p = 0,050), y ninguna intervención superó de forma significativa a las demás tras corregir por comparaciones múltiples. Mediante bosques aleatorios generalizados y perfiles latentes se identificaron cuatro grupos de participantes; en el primero (23,7 %), cinco intervenciones mejoraron 1,08 puntos frente al control (p = 0,016). Asignar a cada persona la intervención según su perfil estimado produjo una mejora esperada de 0,92 puntos (d = 0,20), frente a 0,33 con asignación aleatoria; la diferencia con asignar siempre las intervenciones 6 y 8 (0,67 puntos) no fue significativa (p = 0,121). Los autores consideran que emparejar a las personas con intervenciones específicas podría aumentar el beneficio esperado, aunque lo presentan como un resultado preliminar que requiere validación prospectiva. Entre las limitaciones indican que los perfiles se descubrieron y evaluaron en el mismo ensayo, que el análisis principal de heterogeneidad dentro de cada intervención fue negativo, que el ensayo no tenía potencia para detectar heterogeneidad, que la pérdida de seguimiento fue del 20,6 % y que la muestra es estadounidense y en línea.",
+      "fuente": "Psychological Medicine (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/matching-individuals-to-digital-singlesession-interventions-for-depression-a-machinelearning-analysis-of-treatmenteffect-heterogeneity/B0273D32A9CE020B52E982D9BAA22DEF"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Mantener el seguimiento de síntomas obsesivo-compulsivos previos con clozapina",
+      "descripcion": "Podría ser útil conocer que, en este estudio retrospectivo de un centro de referencia, la prevalencia de síntomas obsesivo-compulsivos no varió tras dos años de clozapina, pero 8 de los pacientes con síntomas previos empeoraron; los propios autores plantean que estos casos podrían requerir un seguimiento más estrecho, sin que el diseño permita establecer causalidad."
+    },
+    {
+      "titulo": "Valorar la cognición cristalizada al interpretar el impacto del maltrato infantil",
+      "descripcion": "Conviene tener presente que la moderación se observó solo en el número de hospitalizaciones y no en el funcionamiento ni en los síntomas, que el diseño es transversal y que el resultado dejó de ser significativo al excluir uno de los estudios de origen; en la práctica, podría considerarse como una hipótesis de trabajo y no como criterio clínico."
+    },
+    {
+      "titulo": "Interpretar con cautela la asignación personalizada de intervenciones digitales",
+      "descripcion": "Podría resultar prudente recordar que el efecto medio de las intervenciones de una sola sesión fue pequeño y que la ventaja de la asignación guiada por perfiles es exploratoria, procede de una muestra estadounidense en línea y requiere validación prospectiva antes de trasladarse a la práctica clínica."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/clozapineassociated-obsessivecompulsive-symptoms-and-disorders-a-2year-mirrorimage-study-using-electronic-health-records/808F86DDE1901851163F3660CEDA7107",
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/crystallized-cognition-as-an-outcomemoderator-following-earlylife-adversity-in-severe-mental-illness/B635404B4AF7E420F0AB74E5A5A524CE",
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/matching-individuals-to-digital-singlesession-interventions-for-depression-a-machinelearning-analysis-of-treatmenteffect-heterogeneity/B0273D32A9CE020B52E982D9BAA22DEF"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Clozapina y síntomas obsesivo-compulsivos: un estudio de imagen en espejo con 365 pacientes",
+    "slide1": {
+      "titular": "Clozapina y síntomas obsesivo-compulsivos: ¿qué muestran los datos?",
+      "subtitulo": "Estudio de imagen en espejo en Psychological Medicine"
+    },
+    "slide2": {
+      "puntos": [
+        "Datos de historias clínicas electrónicas del South London and Maudsley NHS Foundation Trust.",
+        "365 pacientes con esquizofrenia y al menos dos años de clozapina."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Síntomas obsesivo-compulsivos: 9,3 % antes y 9,0 % después.",
+        "Trastorno obsesivo-compulsivo: 1,1 % antes y 1,4 % después.",
+        "Entre quienes tenían síntomas previos, 8 empeoraron y 3 mejoraron."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "Diseño retrospectivo, con cribado mediante procesamiento del lenguaje natural.",
+        "No se incluyó a quienes suspendieron la clozapina por síntomas tempranos."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Los autores no hallan un aumento clínicamente relevante, pero plantean un seguimiento más estrecho de los síntomas preexistentes.",
+      "fuente_apa": "Casetta, C., Mangiaterra, L., Bonora, S., Govind, R., Broadbent, M., Hayes, R. D., & MacCabe, J. H. (2026). Clozapine-associated obsessive-compulsive symptoms and disorders: A 2-year mirror-image study using electronic health records. Psychological Medicine, 57, e6. https://doi.org/10.1017/S0033291726106989",
+      "cta": "Guárdalo y síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un estudio con 365 pacientes con esquizofrenia no halla un aumento clínicamente relevante de síntomas obsesivo-compulsivos tras dos años de clozapina (9,3 % antes y 9,0 % después), aunque los autores plantean vigilar los síntomas previos. Es un estudio retrospectivo de un centro de referencia.",
+  "hashtags": [
+    "#Psicología",
+    "#SaludMental",
+    "#Esquizofrenia",
+    "#Neuropsicología",
+    "#PsicologíaClínica"
+  ]
+}
