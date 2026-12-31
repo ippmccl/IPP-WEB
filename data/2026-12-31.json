@@ -1,0 +1,91 @@
+{
+  "titulo": "Aprendizaje automático con biomarcadores digitales en deterioro cognitivo leve, un ensayo de acupuntura en depresión con insomnio y marcadores de trampas de neutrófilos en deterioro cognitivo leve: claves del 31 de diciembre de 2026",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Frontiers in Aging Neuroscience publica un metaanálisis de 17 estudios y 3.654 participantes que estima una sensibilidad de 0,79 y una especificidad de 0,85 del aprendizaje automático con biomarcadores digitales para detectar el deterioro cognitivo leve, con alto riesgo de sesgo y sin validación externa, y un estudio de casos y controles con 70 personas con deterioro cognitivo leve y 100 controles que asocia tres marcadores de trampas extracelulares de neutrófilos con peor rendimiento cognitivo. Frontiers in Psychiatry recoge un ensayo aleatorizado con 66 participantes en el que la acupuntura obtuvo mayor mejoría que la acupuntura simulada en depresión leve-moderada con insomnio, con hallazgos de neuroimagen preliminares.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "NEUROPSICOLOGÍA",
+      "titular": "Una revisión sistemática con metaanálisis de 17 estudios y 3.654 participantes estima una sensibilidad de 0,79 y una especificidad de 0,85 del aprendizaje automático con biomarcadores digitales multimodales para detectar el deterioro cognitivo leve, con alto riesgo de sesgo en todos los estudios",
+      "cuerpo": "Frontiers in Aging Neuroscience publicó el 31 de diciembre de 2026 una revisión sistemática y metaanálisis de precisión diagnóstica sobre modelos de aprendizaje automático basados en biomarcadores digitales multimodales para diagnosticar el deterioro cognitivo leve (DOI 10.3389/fnagi.2026.1989707). Siguiendo PRISMA-DTA y con registro en PROSPERO, se identificaron 17 estudios con 3.654 participantes; ocho de ellos, con 250 personas con deterioro cognitivo leve y 293 controles sanos, entraron en el metaanálisis. Con un modelo bivariado de efectos aleatorios, la sensibilidad agrupada fue de 0,79 (IC 95 %: 0,69 a 0,86) y la especificidad de 0,85 (IC 95 %: 0,80 a 0,89), con una razón de momios diagnóstica de 21,2. La heterogeneidad de la sensibilidad fue sustancial (I² = 58,8 %). Al usar el peor modelo de cada estudio, la sensibilidad bajó a 0,66 y la especificidad a 0,80. Los 17 estudios se valoraron con alto riesgo global de sesgo y ninguno realizó validación externa independiente. Los autores indican que solo se metaanalizaron 8 de 17 estudios, que las muestras de validación eran pequeñas, que no se graduó formalmente la certeza de la evidencia y que las estimaciones probablemente son optimistas, porque solían seleccionarse los modelos de mejor rendimiento. Concluyen que estos modelos muestran un potencial prometedor para distinguir el deterioro cognitivo leve de la normalidad, pero piden interpretarlo con cautela y estudios multicéntricos con protocolos estandarizados y validación externa rigurosa antes de su uso clínico.",
+      "fuente": "Frontiers in Aging Neuroscience",
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1989707/full"
+    },
+    {
+      "tipo": "SALUD MENTAL",
+      "titular": "Un ensayo aleatorizado con 66 participantes halla mayor mejoría con acupuntura que con acupuntura simulada en depresión leve-moderada con insomnio, con hallazgos de neuroimagen que los autores consideran preliminares",
+      "cuerpo": "Frontiers in Psychiatry publicó el 22 de diciembre de 2026 un ensayo aleatorizado, simple ciego y controlado con acupuntura simulada en personas con depresión leve-moderada e insomnio comórbido (DOI 10.3389/fpsyt.2026.1885514). Se reclutó en Shenzhen (China) entre enero y julio de 2024; se aleatorizó a 66 personas, 64 se incluyeron en el análisis por intención de tratar modificada (32 por grupo) y 60 contaron con resonancia magnética longitudinal. Ambos grupos recibieron 18 sesiones durante seis semanas; la acupuntura simulada usó los mismos puntos con agujas romas no penetrantes. A la semana 6, la diferencia ajustada a favor de la acupuntura fue de 5,96 puntos en la escala de depresión de Hamilton de 17 ítems (IC 95 %: 5,32 a 6,61) y de 4,58 puntos en el Índice de Calidad del Sueño de Pittsburgh (IC 95 %: 4,07 a 5,09), con valores de p ajustados por Holm inferiores a 0,001. La interacción grupo por tiempo en la conectividad funcional no fue significativa tras la corrección y las correlaciones con la clínica no la superaron. Hubo tres eventos adversos leves en el grupo de acupuntura y ninguno en el simulado. Los autores señalan como limitaciones la ausencia de cálculo de potencia en la muestra de imagen, el seguimiento de solo diez semanas, el reclutamiento en un único país, que el personal que aplicó la técnica no estaba cegado y la falta de un grupo de atención habitual. Concluyen que los hallazgos de imagen son preliminares y requieren replicación independiente.",
+      "fuente": "Frontiers in Psychiatry",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1885514/full"
+    },
+    {
+      "tipo": "NEUROPSICOLOGÍA",
+      "titular": "Un estudio de casos y controles con 70 personas con deterioro cognitivo leve y 100 controles relaciona niveles más altos de tres marcadores de trampas extracelulares de neutrófilos con peor rendimiento cognitivo, con validación solo interna",
+      "cuerpo": "Frontiers in Aging Neuroscience publicó el 23 de diciembre de 2026 un estudio de casos y controles sobre trampas extracelulares de neutrófilos y deterioro cognitivo leve (DOI 10.3389/fnagi.2026.1941659). Se realizó en un único centro, el Hospital Popular de Wuxi afiliado a la Universidad Médica de Nanjing, con reclutamiento entre junio de 2022 y mayo de 2024: 70 personas con deterioro cognitivo leve y 100 controles cognitivamente sanos, emparejados por edad y sexo. Se midieron en plasma tres marcadores (CitH3, NE-DNA y MPO-DNA) mediante ELISA. Las personas con deterioro cognitivo leve puntuaron peor en todos los dominios cognitivos evaluados y los tres marcadores fueron más altos (todos con p < 0,001); por ejemplo, el MPO-DNA fue de 520,9 frente a 459,6 ng/L. El área bajo la curva fue de 0,794 para el MPO-DNA y de 0,856 para el panel combinado, con sensibilidad del 82,9 % y especificidad del 77,0 %; corregida por optimismo, fue de 0,847. Los autores reconocen que el diseño transversal no permite establecer causalidad, que es un estudio unicéntrico, que no se midieron marcadores específicos de enfermedad de Alzheimer ni neuroimagen, que no se estudió la evolución hacia demencia y que el modelo solo se validó internamente. Concluyen que estos marcadores se asocian con el deterioro cognitivo multidominio y que el seguimiento longitudinal o su diana terapéutica son hipótesis que requieren validación futura.",
+      "fuente": "Frontiers in Aging Neuroscience",
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1941659/full"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Interpretar con cautela los biomarcadores digitales en deterioro cognitivo leve",
+      "descripcion": "Puede ser útil conocer este metaanálisis como contexto, teniendo presente que los 17 estudios tenían alto riesgo de sesgo, que ninguno contó con validación externa y que los propios autores piden estudios multicéntricos antes de un uso clínico; en la práctica, no sustituiría a la evaluación neuropsicológica completa."
+    },
+    {
+      "titulo": "No extrapolar un ensayo pequeño de acupuntura",
+      "descripcion": "Conviene leer este ensayo como una señal inicial: con 32 personas por grupo, seguimiento de diez semanas, un único país y personal sin cegar, podría ser razonable esperar réplicas independientes antes de plantear conclusiones sobre su lugar en el tratamiento de la depresión con insomnio."
+    },
+    {
+      "titulo": "Tratar los marcadores sanguíneos como hipótesis de investigación",
+      "descripcion": "Podría resultar prudente entender los marcadores de trampas de neutrófilos como una asociación transversal de un solo centro, validada solo internamente y sin marcadores específicos de enfermedad de Alzheimer, por lo que no sería adecuado extraer de ella conclusiones diagnósticas individuales."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1989707/full",
+    "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1885514/full",
+    "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1941659/full"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Aprendizaje automático y biomarcadores digitales para detectar el deterioro cognitivo leve: qué dice el metaanálisis",
+    "slide1": {
+      "titular": "¿Puede el aprendizaje automático ayudar a detectar el deterioro cognitivo leve?",
+      "subtitulo": "Metaanálisis en Frontiers in Aging Neuroscience"
+    },
+    "slide2": {
+      "puntos": [
+        "Se identificaron 17 estudios con 3.654 participantes.",
+        "Ocho estudios entraron en el metaanálisis: 250 personas con deterioro cognitivo leve y 293 controles."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Sensibilidad agrupada de 0,79 y especificidad de 0,85.",
+        "Con el peor modelo de cada estudio: sensibilidad de 0,66 y especificidad de 0,80.",
+        "Razón de momios diagnóstica de 21,2."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "Los 17 estudios tenían alto riesgo global de sesgo.",
+        "Ninguno realizó validación externa independiente."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Los autores piden estudios multicéntricos con protocolos estandarizados y validación externa rigurosa antes de su uso clínico.",
+      "fuente_apa": "Frontiers in Aging Neuroscience. (2026, 31 de diciembre). Machine learning applications based on multimodal digital biomarkers for diagnosing mild cognitive impairment: a systematic review and meta-analysis. https://doi.org/10.3389/fnagi.2026.1989707",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un metaanálisis de 17 estudios estima una sensibilidad de 0,79 y una especificidad de 0,85 del aprendizaje automático con biomarcadores digitales para detectar el deterioro cognitivo leve. Todos los estudios tenían alto riesgo de sesgo y ninguno tuvo validación externa, así que los autores piden más investigación antes de su uso clínico.",
+  "hashtags": [
+    "#Neuropsicología",
+    "#DeterioroCognitivo",
+    "#SaludMental",
+    "#Depresión",
+    "#PsicologíaClínica"
+  ]
+}
