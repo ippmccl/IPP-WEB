@@ -1,0 +1,107 @@
+{
+  "titulo": "Terapia centrada en la familia en riesgo clínico alto de psicosis, la comunicación de la intención suicida en las muertes por suicidio en Estados Unidos y la heterogeneidad de los metaanálisis en autismo adulto: claves del 1 de enero de 2027",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "JAMA Psychiatry publica un ensayo con 198 jóvenes con riesgo clínico alto de psicosis en el que la terapia centrada en la familia no difirió de la atención habitual mejorada en síntomas positivos, aunque se asoció con mejoras en síntomas negativos y funcionamiento; un estudio con 438.571 suicidios en Estados Unidos entre 2003 y 2023 en el que el aumento se concentró en las muertes sin comunicación documentada de la intención; y un análisis de 122 metaanálisis sobre autismo en adultos en el que solo el 6 % informó de intervalos de predicción. Frontiers in Aging Neuroscience recoge la asociación del agua libre del globo pálido externo con el deterioro cognitivo en Parkinson recién diagnosticado, y Frontiers in Psychiatry un estudio con 1.958 adolescentes con depresión y autolesiones no suicidas.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "PSICOSIS",
+      "titular": "Un ensayo de 198 jóvenes con riesgo clínico alto de psicosis no halla diferencias en los síntomas positivos entre la terapia centrada en la familia y la atención habitual mejorada, pero sí mejoras en síntomas negativos y funcionamiento",
+      "cuerpo": "JAMA Psychiatry publicó el 30 de diciembre de 2026 un ensayo clínico aleatorizado multicéntrico sobre la terapia centrada en la familia para jóvenes con riesgo clínico alto de psicosis (DOI 10.1001/jamapsychiatry.2026.4453; registro NCT04338152). Se realizó en siete centros académicos de Estados Unidos y Canadá, con reclutamiento entre el 20 de enero de 2021 y el 9 de agosto de 2024. Participaron 198 jóvenes de 12 a 25 años que cumplían criterios de síndromes de riesgo de psicosis (edad media de 16,3 años; 59,6 % mujeres). La terapia centrada en la familia consistió en 18 sesiones a lo largo de seis meses, con psicoeducación familiar, mejora de la comunicación y entrenamiento en resolución de problemas; el grupo comparador recibió atención habitual mejorada, con tres sesiones de educación familiar y cinco sesiones mensuales de apoyo individual. A los seis meses conservaban la evaluación el 66,7 % del grupo de terapia familiar (68 de 102) y el 76,0 % del comparador (73 de 96). La variable principal, el cambio en los síntomas positivos, no mostró diferencias significativas entre grupos (F(1,172) = 0,39; p = 0,53). En las variables secundarias, la terapia familiar se asoció con mayor mejora de los síntomas negativos (p = 0,03; η² parcial = 0,033) y del funcionamiento psicosocial (p = 0,008; η² parcial = 0,054), con beneficios que los autores sitúan sobre todo en quienes partían de mayor deterioro. Los autores concluyen que la intervención no mejoró de forma diferencial los síntomas positivos, aunque sí se asoció con mejoras en síntomas negativos y en funcionamiento psicosocial.",
+      "fuente": "JAMA Psychiatry",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858337"
+    },
+    {
+      "tipo": "SUICIDIO",
+      "titular": "Un estudio con 438.571 fallecimientos por suicidio en Estados Unidos halla que el aumento entre 2003 y 2023 se concentró en muertes sin comunicación documentada de la intención suicida",
+      "cuerpo": "JAMA Psychiatry publicó el 30 de diciembre de 2026 un estudio transversal seriado sobre la mortalidad por suicidio según la comunicación documentada de la intención suicida (DOI 10.1001/jamapsychiatry.2026.4317). Los autores analizaron datos del Sistema Nacional de Notificación de Muertes Violentas de Estados Unidos entre 2003 y 2023, con 438.571 fallecimientos por suicidio (edad media de 46,5 años; 78,5 % varones). En 92.256 casos (21,0 %) constaba que la persona había comunicado su intención en el mes previo a la muerte, y en 346.315 no constaba. La tasa global ajustada por edad pasó de 11,6 a 15,9 por 100.000 (cambio porcentual anual medio del 1,05 %; IC 95 %: 0,83 a 1,32). En las muertes con comunicación documentada apenas hubo cambio neto (−0,41 %; IC 95 %: −0,86 a 0,22), mientras que en las muertes sin comunicación documentada el aumento fue constante (1,69 %; IC 95 %: 1,52 a 1,95). La diferencia absoluta entre ambos grupos se amplió de 6,2 a 10,2 por 100.000. Los mayores incrementos sin comunicación documentada se dieron en adolescentes de 10 a 19 años (2,94 %), en especial mujeres (4,85 %) y adolescentes negros (4,60 %), y en adultos asiáticos de 20 a 34 años (4,56 %). Las comunicaciones se dirigieron sobre todo a parejas o familiares y en menos del 5 % de los casos a profesionales sanitarios. Los autores plantean que harían falta enfoques universales y previos al riesgo, como un mejor cribado, el almacenamiento seguro de armas de fuego y otras medidas de restricción de medios, además de un mejor tratamiento de los trastornos psiquiátricos.",
+      "fuente": "JAMA Psychiatry",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858339"
+    },
+    {
+      "tipo": "METODOLOGÍA",
+      "titular": "Un análisis de 122 metaanálisis sobre autismo en adultos muestra que solo el 6 % informó de intervalos de predicción y que muchos efectos significativos podrían no mantenerse en otros contextos",
+      "cuerpo": "JAMA Psychiatry publicó el 30 de diciembre de 2026 un estudio de metainvestigación sobre la heterogeneidad de la evidencia metaanalítica en autismo que incluye a personas adultas (DOI 10.1001/jamapsychiatry.2026.4407; autoría de Rødgaard, Jensen, Miskowiak, Mottron e Ioannidis). Los autores buscaron en PubMed el 24 de mayo de 2025, siguieron las pautas PRISMA para extraer los datos y reanalizaron los tamaños del efecto de los dominios más amplios para calcular intervalos de predicción. Identificaron 122 metaanálisis repartidos en ocho dominios de investigación, todos con adultos autistas o con niños y adultos. Solo 7 (6 %) informaron de intervalos de predicción. En los dominios de tratamiento, comorbilidad y cognición, los intervalos de predicción eran con frecuencia mucho más amplios que los intervalos de confianza. Entre los efectos de tratamiento estadísticamente significativos, 33 de 50 (66 %) tenían intervalos de predicción que incluían el valor nulo, y lo mismo ocurría en 22 de 29 (76 %) de los efectos significativos de cognición. Además, 91 metaanálisis (75 %) realizaron al menos un análisis de moderadores, 70 (57 %) afirmaron un efecto moderador y 49 (40 %) contaban con un moderador estadísticamente justificado; características clínicas como el subtipo de autismo, la gravedad, la edad al diagnóstico o la comorbilidad se analizaron rara vez. Los autores concluyen que muchos promedios aparentemente precisos varían mucho entre muestras y contextos, y recomiendan informar de forma rutinaria de los intervalos de predicción, describir mejor las muestras y realizar análisis de moderadores significativos.",
+      "fuente": "JAMA Psychiatry",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858338"
+    },
+    {
+      "tipo": "NEUROPSICOLOGÍA",
+      "titular": "Un estudio con 181 pacientes con Parkinson recién diagnosticado asocia el agua libre en el globo pálido externo con la queja cognitiva subjetiva y con un descenso cognitivo posterior",
+      "cuerpo": "Frontiers in Aging Neuroscience publicó el 11 de diciembre de 2026 un estudio sobre el agua libre de los ganglios basales medida con resonancia magnética de difusión de 3 teslas en la enfermedad de Parkinson recién diagnosticada (DOI 10.3389/fnagi.2026.2033555). Participaron 181 pacientes sin tratamiento farmacológico previo (30 con cognición normal, 53 con deterioro cognitivo subjetivo y 98 con deterioro cognitivo leve) y 24 controles sanos. Tras la corrección por tasa de falsos descubrimientos, solo el agua libre del globo pálido externo difirió entre grupos: era mayor en los pacientes con deterioro cognitivo subjetivo y con deterioro cognitivo leve que en los de cognición normal y en los controles, sin diferencias significativas entre los dos primeros. En los pacientes, el agua libre de esta región se correlacionó con la cadena ligera de neurofilamentos en plasma (ρ = 0,262; p ajustada = 0,002). En el análisis longitudinal, con 124 pacientes y 348 evaluaciones con el MoCA durante un seguimiento medio de 2,21 años, cada aumento de 0,01 en el agua libre basal se asoció con un descenso adicional de 0,033 puntos al año (β = −0,033; IC 95 %: −0,059 a −0,007; p = 0,012). Los autores señalan como limitaciones que es un estudio unicéntrico con grupos desiguales, que el seguimiento se limitó al MoCA en un subgrupo, que no se controló el tratamiento dopaminérgico posterior y que el agua libre no es patológicamente específica, por lo que la asociación con la cadena ligera de neurofilamentos no establece un mecanismo.",
+      "fuente": "Frontiers in Aging Neuroscience",
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.2033555/full"
+    },
+    {
+      "tipo": "ADOLESCENCIA",
+      "titular": "Un estudio multicéntrico con 1.958 adolescentes con depresión y autolesiones no suicidas describe factores asociados a los intentos de suicidio en el último año",
+      "cuerpo": "Frontiers in Psychiatry publicó el 11 de diciembre de 2026 un estudio exploratorio sobre autolesiones no suicidas e intentos de suicidio en el último año en adolescentes con depresión en China (DOI 10.3389/fpsyt.2026.2013981). Es una encuesta transversal multicéntrica realizada en 16 hospitales psiquiátricos entre enero y diciembre de 2021, con 2.343 adolescentes de 12 a 18 años con depresión. La muestra analítica fue de 1.958 con antecedentes de autolesión no suicida, y 994 de ellos (50,8 %) informaron de un intento de suicidio en el último año. Se asociaron a un mayor riesgo el frotamiento vigoroso de la piel (OR = 3,55), el número de tipos de método de autolesión (OR = 1,15), un trastorno mental diagnosticado previamente (OR = 1,55) y la puntuación del PHQ-9 (OR = 1,05), todos con p < 0,001. Tomar medicación en exceso se asoció con una OR de 0,72 (p = 0,041), algo que los autores advierten de que no debe leerse como protector. El modelo completo con interacciones no mejoró de forma significativa al modelo de efectos principales (p = 0,071), y un modelo reducido exploratorio mostró una mejora pequeña del ajuste (ΔR² de McFadden = 0,006), por lo que los autores consideran las interacciones como generadoras de hipótesis. Entre las limitaciones señalan el diseño transversal, una muestra con un 77,83 % de mujeres, la mezcla de depresión unipolar y bipolar, la medición del intento de suicidio con un único ítem de respuesta sí o no, la ausencia de ajuste por múltiples comparaciones y una muestra predominantemente de etnia han.",
+      "fuente": "Frontiers in Psychiatry",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.2013981/full"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Interpretar con cautela un ensayo sin efecto en la variable principal",
+      "descripcion": "Puede ser útil considerar que la terapia centrada en la familia no mejoró de forma diferencial los síntomas positivos, y que los resultados favorables en síntomas negativos y funcionamiento eran secundarios; en la práctica, podrían valorarse como un indicio que requiere replicación, con una retención a los seis meses del 66,7 % y el 76,0 %."
+    },
+    {
+      "titulo": "Tener presente que buena parte de las muertes por suicidio no se comunican",
+      "descripcion": "Conviene recordar que en el 79 % de los fallecimientos analizados no constaba una comunicación previa de la intención suicida y que, cuando la había, menos del 5 % iba dirigida a profesionales sanitarios; podría resultar razonable, en su caso, reforzar la exploración activa y el trabajo con el entorno cercano, sin extraer de este estudio observacional pautas individuales."
+    },
+    {
+      "titulo": "Leer los metaanálisis junto con sus intervalos de predicción",
+      "descripcion": "Podría ser útil, al consultar metaanálisis en autismo adulto, comprobar si informan de intervalos de predicción y de análisis de moderadores, dado que el 66 % de los efectos de tratamiento significativos analizados tenía un intervalo de predicción que incluía el valor nulo."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858337",
+    "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858339",
+    "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2858338",
+    "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.2033555/full",
+    "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.2013981/full"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Terapia centrada en la familia en jóvenes con riesgo clínico alto de psicosis: qué dice el ensayo",
+    "slide1": {
+      "titular": "¿Ayuda la terapia familiar en el riesgo de psicosis?",
+      "subtitulo": "Ensayo clínico en JAMA Psychiatry"
+    },
+    "slide2": {
+      "puntos": [
+        "Participaron 198 jóvenes de 12 a 25 años con riesgo clínico alto de psicosis.",
+        "La terapia familiar tuvo 18 sesiones en seis meses."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Síntomas positivos: sin diferencias entre grupos (p = 0,53).",
+        "Síntomas negativos: mejora a favor de la terapia familiar (p = 0,03).",
+        "Funcionamiento psicosocial: mejora a favor de la terapia familiar (p = 0,008)."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "La retención a los seis meses fue del 66,7 % y del 76,0 %.",
+        "Las mejoras en síntomas negativos y funcionamiento eran variables secundarias."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Los autores concluyen que la intervención no mejoró de forma diferencial los síntomas positivos, pero se asoció con mejoras en síntomas negativos y funcionamiento psicosocial.",
+      "fuente_apa": "JAMA Psychiatry. (2026, 30 de diciembre). Family-focused therapy vs enhanced usual care for youth at clinical high risk for psychosis: A randomized clinical trial. https://doi.org/10.1001/jamapsychiatry.2026.4453",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un ensayo con 198 jóvenes con riesgo clínico alto de psicosis no encuentra diferencias en síntomas positivos entre la terapia centrada en la familia y la atención habitual mejorada, aunque sí mejoras en síntomas negativos y funcionamiento psicosocial, ambos resultados secundarios.",
+  "hashtags": [
+    "#Psicología",
+    "#SaludMental",
+    "#Psicosis",
+    "#TerapiaFamiliar",
+    "#PsicologíaClínica"
+  ]
+}
