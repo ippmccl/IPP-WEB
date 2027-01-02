@@ -1,0 +1,99 @@
+{
+  "titulo": "Deterioro cognitivo tras el síndrome de encefalopatía posterior reversible, cognición subjetiva y funcionamiento laboral en la depresión mayor, mecanismos de la terapia cognitiva basada en mindfulness y un ensayo de prueba de concepto con tocilizumab: claves del 2 de enero de 2027",
+  "nota_editorial": "Las claves prácticas que se recogen a continuación forman parte del análisis editorial del Observatorio de Actualidad del IPP y no constituyen recomendación clínica individualizada.",
+  "resumen": "Frontiers in Neurology recoge un estudio con 19 pacientes con síndrome de encefalopatía posterior reversible en el que 10 de los 12 evaluados con batería neuropsicológica completa presentaron deterioro cognitivo; un análisis en Frontiers in Psychiatry con 295 personas empleadas con depresión mayor en remisión asocia la cognición subjetiva con el funcionamiento laboral y psicosocial; un análisis secundario del ensayo RESPOND en Psychological Medicine examina el descentramiento como mecanismo de la terapia cognitiva basada en mindfulness; y un ensayo de prueba de concepto en JAMA Psychiatry con 30 participantes no halla diferencias significativas en la variable principal con tocilizumab frente a placebo.",
+  "audiencia": "ambos",
+  "nacionales": [],
+  "internacionales": [
+    {
+      "tipo": "NEUROPSICOLOGÍA",
+      "titular": "Un estudio con 19 pacientes con síndrome de encefalopatía posterior reversible halla deterioro cognitivo en 10 de los 12 evaluados con una batería neuropsicológica completa",
+      "cuerpo": "Frontiers in Neurology publicó el 28 de diciembre de 2026 un informe breve de investigación sobre los aspectos neuropsicológicos del síndrome de encefalopatía posterior reversible, conocido por sus siglas en inglés PRES (DOI 10.3389/fneur.2026.2047635). Se trata de un estudio observacional transversal en adultos con diagnóstico de PRES según criterios establecidos. Participaron 19 pacientes (edad media de 39,4 ± 17,7 años; 84 % mujeres), todos con evaluación clínica y de neuroimagen. De ellos, 12 completaron una evaluación neuropsicológica de atención, funciones ejecutivas, lenguaje, memoria y visuoconstrucción, a una mediana de 9,1 meses desde el inicio de los síntomas, y se consideró deterioro una puntuación z inferior a −1,5 en al menos una medida. En neuroimagen, 15 pacientes (79 %) presentaron edema vasogénico, sobre todo parieto-occipital, y 7 (37 %) lesiones supratentoriales permanentes. El resultado funcional fue favorable (puntuación 0-1 en la escala de Rankin modificada) en el 79 %. El cribado con el MoCA quedó por debajo del punto de corte ajustado por escolaridad en 8 de 12 pacientes (67 %), y la evaluación completa mostró deterioro en 10 de 12 (83 %), con mayor afectación de los dominios ejecutivo, atencional y visuoespacial. Se observó deterioro en 7 de los 8 pacientes sin lesiones isquémicas o hemorrágicas permanentes en el seguimiento. Según el resumen del artículo, el deterioro cognitivo es frecuente tras el PRES aunque el pronóstico funcional sea bueno, y no parece depender únicamente de lesiones permanentes visibles en la neuroimagen. El propio artículo figura como versión preliminar, con la publicación definitiva pendiente.",
+      "fuente": "Frontiers in Neurology",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2047635/abstract"
+    },
+    {
+      "tipo": "DEPRESIÓN",
+      "titular": "Un análisis con 295 personas empleadas con depresión mayor en remisión asocia el deterioro cognitivo subjetivo con un peor funcionamiento laboral y psicosocial",
+      "cuerpo": "Frontiers in Psychiatry publicó el 2 de diciembre de 2026 un análisis secundario de un estudio transversal multicéntrico realizado en siete centros de salud mental de China entre diciembre de 2020 y noviembre de 2021 (DOI 10.3389/fpsyt.2026.1981924). De las 521 personas del estudio original, se analizaron 295 con trastorno depresivo mayor en remisión y con empleo (edad media de 33,01 años; 74,24 % mujeres; 91,19 % con empleo a tiempo completo). Los autores aplicaron regresiones lineales multivariables ajustadas por variables demográficas y clínicas, síntomas depresivos y ansiosos y rendimiento cognitivo objetivo medido con la prueba THINC-it. En los modelos totalmente ajustados, un mayor deterioro cognitivo subjetivo (PDQ-5) se asoció con mayor deterioro del rendimiento laboral (β = 0,19; IC 95 %: 0,11 a 0,26), con mayor deterioro psicosocial (β = 0,59; IC 95 %: 0,38 a 0,80) y con menor calidad de vida (β = −0,13; IC 95 %: −0,20 a −0,07). No se halló asociación significativa con el absentismo laboral (β = 0,03; IC 95 %: −0,50 a 0,54). Se exploraron como posibles moderadores la edad, el sexo, el estado civil, la edad de inicio y la gravedad de la ansiedad, aunque los propios autores recomiendan cautela al interpretar estos análisis. Concluyen que el deterioro cognitivo subjetivo podría ser un factor clínicamente relevante asociado con el funcionamiento en la depresión mayor y que merece más investigación. Entre las limitaciones señalan el diseño transversal, que impide establecer causalidad, el uso de medidas autoinformadas, la posible presencia de factores de confusión no medidos y la inclusión exclusiva de personas empleadas.",
+      "fuente": "Frontiers in Psychiatry",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1981924/full"
+    },
+    {
+      "tipo": "PSICOTERAPIA",
+      "titular": "Un análisis secundario del ensayo RESPOND en 234 adultos sugiere que la terapia cognitiva basada en mindfulness actúa en parte mediante el descentramiento, también en depresión más grave",
+      "cuerpo": "Psychological Medicine publicó el 13 de julio de 2026 un análisis secundario de moderación y mediación del ensayo aleatorizado RESPOND sobre la terapia cognitiva basada en mindfulness (MBCT, por sus siglas en inglés) en depresión difícil de tratar (DOI 10.1017/S0033291726105212). Participaron 234 adultos que no habían remitido tras al menos 12 sesiones de terapia psicológica de alta intensidad (PHQ-9 igual o superior a 10), con una edad media de 42,5 años y un 70,9 % de mujeres. Se comparó MBCT más tratamiento habitual con el tratamiento habitual solo, con evaluaciones al inicio, a las 10 semanas y a las 34 semanas (datos de seguimiento del 91,4 % y del 86,7 %, respectivamente). El grupo de MBCT mostró menor puntuación en el PHQ-9 de seguimiento (b = −2,48; IC 95 %: −3,83 a −1,12; p < 0,001). La gravedad basal no moderó el efecto del tratamiento (interacción b = −0,09; p = 0,618). La mejora del descentramiento explicó parte del efecto (efecto indirecto = −0,52; IC 95 %: −1,02 a −0,02; efecto directo = −1,94; efecto total = −2,46). En el análisis de mediación moderada, la gravedad basal modificó la relación entre el descentramiento y la mejoría: el efecto indirecto fue de −0,98 con una desviación estándar por encima de la gravedad media, de −0,53 en la media y no significativo con una por debajo (−0,08; IC 95 %: −0,62 a 0,51). Los autores no hallaron apoyo para la idea de que una mayor gravedad limite la eficacia de la MBCT, y advierten de que el análisis es exploratorio, porque la muestra se calculó para evaluar eficacia y no mediación.",
+      "fuente": "Psychological Medicine",
+      "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/mechanisms-of-mindfulnessbased-cognitive-therapy-in-difficulttotreat-depression-moderation-and-mediation-analyses-from-the-respond-trial/BD3D6E6543F8E8505DC6433DB754F28C"
+    },
+    {
+      "tipo": "INFLAMACIÓN",
+      "titular": "Un ensayo de prueba de concepto con 30 personas no halla diferencias significativas en depresión entre tocilizumab y placebo, aunque los autores proponen la vía de la interleucina 6 como posible diana",
+      "cuerpo": "JAMA Psychiatry publicó el 20 de mayo de 2026 un ensayo clínico aleatorizado de prueba de concepto sobre la interleucina 6 como posible diana terapéutica en la depresión (DOI 10.1001/jamapsychiatry.2026.1053; registro ISRCTN16942542). Fue un estudio doble ciego, de grupos paralelos y controlado con placebo, de cuatro semanas, con una infusión intravenosa única de tocilizumab (8 mg/kg, con un máximo de 800 mg) o de suero salino. Se aleatorizó a 30 personas (14 con tocilizumab y 16 con placebo); el 80 % eran mujeres y la edad media fue de 41,1 años. La variable principal, los síntomas somáticos en el día 14, no mostró diferencias significativas (diferencia media ajustada de −0,12; IC 95 %: −2,51 a 2,28), y tampoco la depresión total en el seguimiento final (−2,10; IC 95 %: −9,18 a 4,98). En el día 28, la remisión fue del 53,9 % (7 de 13) con tocilizumab y del 31,3 % (5 de 16) con placebo, y la respuesta del 46,2 % (6 de 13) y del 18,8 % (3 de 16), con intervalos de confianza que incluían la ausencia de efecto. El mayor efecto exploratorio se observó en la fatiga (−4,69; IC 95 %: −9,63 a 0,25). La mejoría se asoció con la proteína C reactiva de alta sensibilidad basal, pero no con la interleucina 6. No hubo acontecimientos adversos graves ni abandonos. Los autores indican que el estudio no tenía potencia para demostrar eficacia, proponen que la medición repetida de la proteína C reactiva podría ayudar a identificar a quienes más se beneficiarían y piden un ensayo de eficacia de mayor tamaño.",
+      "fuente": "JAMA Psychiatry",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2848978"
+    }
+  ],
+  "papers": [],
+  "herramientas": [],
+  "alertas": [],
+  "prioridades": [
+    {
+      "titulo": "Considerar el seguimiento neuropsicológico tras el síndrome de encefalopatía posterior reversible",
+      "descripcion": "Puede ser útil tener presente que 10 de los 12 pacientes evaluados presentaron deterioro cognitivo pese a un resultado funcional favorable en el 79 %; en la práctica, podría valorarse la evaluación neuropsicológica en el seguimiento, con la cautela que imponen una muestra de 19 pacientes y un artículo aún en versión preliminar."
+    },
+    {
+      "titulo": "Explorar la cognición subjetiva en la depresión mayor en remisión",
+      "descripcion": "Dado que el deterioro cognitivo subjetivo se asoció con peor rendimiento laboral y menor calidad de vida, podría resultar útil incluir su exploración en la evaluación del funcionamiento, teniendo en cuenta que el diseño transversal no permite establecer causalidad."
+    },
+    {
+      "titulo": "Interpretar con cautela los análisis exploratorios y de prueba de concepto",
+      "descripcion": "Tanto el análisis de mediación del ensayo RESPOND como el ensayo con tocilizumab son exploratorios o de prueba de concepto, sin potencia específica para sus conclusiones; en función de su replicación, sus resultados podrían considerarse hipótesis de trabajo y no base para modificar la práctica."
+    }
+  ],
+  "fuentes_verificadas": [
+    "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2047635/abstract",
+    "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1981924/full",
+    "https://www.cambridge.org/core/journals/psychological-medicine/article/mechanisms-of-mindfulnessbased-cognitive-therapy-in-difficulttotreat-depression-moderation-and-mediation-analyses-from-the-respond-trial/BD3D6E6543F8E8505DC6433DB754F28C",
+    "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2848978"
+  ],
+  "carousel": {
+    "noticia_seleccionada": "Deterioro cognitivo tras el síndrome de encefalopatía posterior reversible: qué muestra un estudio neuropsicológico",
+    "slide1": {
+      "titular": "¿Queda deterioro cognitivo tras el PRES?",
+      "subtitulo": "Estudio neuropsicológico en Frontiers in Neurology"
+    },
+    "slide2": {
+      "puntos": [
+        "Participaron 19 adultos con síndrome de encefalopatía posterior reversible.",
+        "Doce completaron una evaluación neuropsicológica a una mediana de 9,1 meses."
+      ]
+    },
+    "slide3": {
+      "puntos": [
+        "Deterioro en la evaluación completa: 10 de 12 pacientes (83 %).",
+        "MoCA por debajo del punto de corte: 8 de 12 (67 %).",
+        "Más afectados: dominios ejecutivo, atencional y visuoespacial."
+      ]
+    },
+    "slide4": {
+      "puntos": [
+        "El resultado funcional fue favorable en el 79 %.",
+        "Hubo deterioro en 7 de 8 pacientes sin lesiones permanentes en el seguimiento."
+      ]
+    },
+    "slide5": {
+      "mensaje_autoridad": "Según el resumen del artículo, el deterioro cognitivo es frecuente tras el PRES aunque el pronóstico funcional sea bueno, y no parece depender solo de lesiones permanentes visibles en neuroimagen.",
+      "fuente_apa": "Frontiers in Neurology. (2026, 28 de diciembre). Neuropsychological aspects of posterior reversible encephalopathy syndrome. https://doi.org/10.3389/fneur.2026.2047635",
+      "cta": "Síguenos en @IPP.Psicologia"
+    }
+  },
+  "copy_rrss": "Un estudio con 19 pacientes con síndrome de encefalopatía posterior reversible describe deterioro cognitivo en 10 de los 12 evaluados con batería neuropsicológica completa, a pesar de que el resultado funcional fue favorable en el 79 %. El deterioro afectó sobre todo a funciones ejecutivas, atención y habilidades visuoespaciales. Es un estudio con muestra pequeña y en versión preliminar.",
+  "hashtags": [
+    "#Psicología",
+    "#Neuropsicología",
+    "#SaludMental",
+    "#Cognición",
+    "#PsicologíaClínica"
+  ]
+}
